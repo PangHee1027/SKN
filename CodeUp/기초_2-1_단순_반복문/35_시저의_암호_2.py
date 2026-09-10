@@ -1,23 +1,19 @@
 a = input()
 b = []
 
-def caesar(str) :
+def caesar(str, key) :
     result = ""
     match str :
         case " " :
             result = " "
-        case "x" :
-            result = chr(ord("a"))
-        case "y" :
-            result = chr(ord("a") + 1)
-        case "z" : 
-            result = chr(ord("a") + 2)
         case _ :
-            result = chr(ord(str) + 3)
+            if ord(str) + key > ord("z") :
+                result = chr(ord("a") + ord(str) + key - ord("z") - 1)
+            else :
+                result = chr(ord(str) + key)
     return result
 
-
 for i in a :
-    b.append(caesar(i))
+    b.append(caesar(i, 3))
 
 print("".join(b))
