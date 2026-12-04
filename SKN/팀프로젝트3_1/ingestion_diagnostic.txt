@@ -1,0 +1,268 @@
+
+========== RAW HTML 검사 ==========
+
+[EXT-02_Airway_Obstruction.html]
+파일 크기: 145,848자
+페이지 제목: 심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청 심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청
+추출 텍스트: 5,005자
+본문 미리보기: 심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청 심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-03_Burns.html]
+파일 크기: 153,174자
+페이지 제목: 화상 | 국가건강정보포털 | 질병관리청 화상 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 7,987자
+본문 미리보기: 화상 | 국가건강정보포털 | 질병관리청 화상 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-04_Fracture.html]
+파일 크기: 155,669자
+페이지 제목: 골절 | 국가건강정보포털 | 질병관리청 골절 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 9,029자
+본문 미리보기: 골절 | 국가건강정보포털 | 질병관리청 골절 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-05_Syncope.html]
+파일 크기: 156,201자
+페이지 제목: 실신 | 국가건강정보포털 | 질병관리청 실신 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 12,754자
+본문 미리보기: 실신 | 국가건강정보포털 | 질병관리청 실신 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-06_Epilepsy.html]
+파일 크기: 163,811자
+페이지 제목: 뇌전증 | 국가건강정보포털 | 질병관리청 뇌전증 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 12,639자
+본문 미리보기: 뇌전증 | 국가건강정보포털 | 질병관리청 뇌전증 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-07_Laceration_Bleeding.html]
+파일 크기: 148,596자
+페이지 제목: 열상 | 국가건강정보포털 | 질병관리청 열상 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 6,865자
+본문 미리보기: 열상 | 국가건강정보포털 | 질병관리청 열상 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-08_Wound_Care.html]
+파일 크기: 149,026자
+페이지 제목: 상처관리와 흉터예방 | 국가건강정보포털 | 질병관리청 상처관리와 흉터예방 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 6,385자
+본문 미리보기: 상처관리와 흉터예방 | 국가건강정보포털 | 질병관리청 상처관리와 흉터예방 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-09_Heat_Illness.html]
+파일 크기: 138,234자
+페이지 제목: 이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청 이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 6,039자
+본문 미리보기: 이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청 이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+[EXT-10_Cold_Injuries.html]
+파일 크기: 140,974자
+페이지 제목: 겨울철 대표 질환별 응급조치 요령 | 국가건강정보포털 | 질병관리청 겨울철 대표 질환별 응급조치 요령 | 국가건강정보포털 | 질병관리청
+추출 텍스트: 4,053자
+본문 미리보기: 겨울철 대표 질환별 응급조치 요령 | 국가건강정보포털 | 질병관리청 겨울철 대표 질환별 응급조치 요령 | 국가건강정보포털 | 질병관리청 본문으로 바로가기 주메뉴 바로가기 건강정보 검색 건강정보 검색 필요한 건강정보 를 검색해보세요! 검색 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 닫기 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 닫기 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터 닫기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만
+HTML 원문 미리보기: <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta property="og:url" content="https://health.kdca.go.kr/healthinfo/biz/health/main/mainPage/main.do">
+    <meta property="og:title" content="질병관리청 국가건강정보포털 ">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:/
+
+========== documents.jsonl 검사 ==========
+전체 레코드 수: 10
+
+--- 레코드 1 ---
+최상위 키: ['doc_id', 'title', 'embedded_title', 'category', 'publisher', 'source_type', 'catalog_source_type', 'audience', 'updated_at', 'source_url', 'download_url', 'rag_use', 'license_or_usage_note', 'catalog_priority', 'source_status', 'source_file', 'source_sha256', 'extraction_engine', 'extracted_at', 'text', 'blocks', 'warnings']
+메타데이터: {}
+텍스트 필드: text
+텍스트 길이: 740,245자
+미리보기: 연 혁
+∙ 2006년 : 「공용 심폐소생술 가이드라인」(보건복지부, 대한심폐소생협회) 제정
+∙ 2011년 : 「공용 심폐소생술 가이드라인」(보건복지부, 대한심폐소생협회) 개정
+∙ 2015년 : 「2015 한국형 심폐소생술 가이드라인」 (질병관리본부, 대한심폐소생협회) 개정
+∙ 2020년 : 「2020년 한국심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+∙ 2025년 : 「2025년 한국 심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+
+2025년 한국 심폐소생술 가이드라인 개정 위원
+가이드라인 개발 총괄운영위원회
+정성필(총괄위원장, 연세의대), 황성오(자문위원장, 대한심폐소생협회 이사장, 원주의대), 조규종
+(기본소생술 위원장, 한림의대), 차경철(전문소생술 위원장, 원주의대), 윤준성(소생 후 치료 위원장,
+가톨릭의대), 김도균(소아소생술 위원장, 서울의대), 심규홍(신생아소생술 위원장, 인제의대),
+오윤희(교육 및 실행 위원장, 서울아산병원), 이창희(
+텍스트 필드: download_url
+텍스트 길이: 87자
+미리보기: https://is.kdca.go.kr/cscdfile2/biz/ip/filecmmn/ipFileDown.do?fileDetailId=19fd023acf29
+
+--- 레코드 2 ---
+최상위 키: ['doc_id', 'title', 'embedded_title', 'category', 'publisher', 'source_type', 'catalog_source_type', 'audience', 'updated_at', 'source_url', 'download_url', 'rag_use', 'license_or_usage_note', 'catalog_priority', 'source_status', 'source_file', 'source_sha256', 'extraction_engine', 'extracted_at', 'text', 'blocks', 'warnings']
+메타데이터: {}
+텍스트 필드: source_url
+텍스트 길이: 117자
+미리보기: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6227
+텍스트 필드: source_sha256
+텍스트 길이: 64자
+미리보기: 751ed341238879da622eec592b78966d9ecfabf88a81d41d8718c0b7108d720a
+
+--- 레코드 3 ---
+최상위 키: ['doc_id', 'title', 'embedded_title', 'category', 'publisher', 'source_type', 'catalog_source_type', 'audience', 'updated_at', 'source_url', 'download_url', 'rag_use', 'license_or_usage_note', 'catalog_priority', 'source_status', 'source_file', 'source_sha256', 'extraction_engine', 'extracted_at', 'text', 'blocks', 'warnings']
+메타데이터: {}
+텍스트 필드: source_url
+텍스트 길이: 117자
+미리보기: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6584
+텍스트 필드: source_sha256
+텍스트 길이: 64자
+미리보기: 598500c4a98f8d9200de78609036f2462e26c65ef562a008cec27528bd0e9160
+
+--- 레코드 4 ---
+최상위 키: ['doc_id', 'title', 'embedded_title', 'category', 'publisher', 'source_type', 'catalog_source_type', 'audience', 'updated_at', 'source_url', 'download_url', 'rag_use', 'license_or_usage_note', 'catalog_priority', 'source_status', 'source_file', 'source_sha256', 'extraction_engine', 'extracted_at', 'text', 'blocks', 'warnings']
+메타데이터: {}
+텍스트 필드: source_url
+텍스트 길이: 117자
+미리보기: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5463
+텍스트 필드: source_sha256
+텍스트 길이: 64자
+미리보기: 321c0c3b6be260c816ce00d5b065ac6d4fecc4b7bdf0c797cb316ab7bb55dbc7
+
+--- 레코드 5 ---
+최상위 키: ['doc_id', 'title', 'embedded_title', 'category', 'publisher', 'source_type', 'catalog_source_type', 'audience', 'updated_at', 'source_url', 'download_url', 'rag_use', 'license_or_usage_note', 'catalog_priority', 'source_status', 'source_file', 'source_sha256', 'extraction_engine', 'extracted_at', 'text', 'blocks', 'warnings']
+메타데이터: {}
+텍스트 필드: source_url
+텍스트 길이: 117자
+미리보기: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5853
+텍스트 필드: source_sha256
+텍스트 길이: 64자
+미리보기: 362e9a1d2c221d49f64ca3b874cb46a16ff98c313529141d34afe2f53292b1b7
+
+========== chunks.jsonl 검사 ==========
+전체 레코드 수: 1231
+
+--- 레코드 1 ---
+최상위 키: ['id', 'page_content', 'metadata']
+메타데이터: {'doc_id': 'EXT-01', 'source_doc': '2025년 한국 심폐소생술 가이드라인', 'category': 'CPR_AED', 'situation': ['cpr'], 'target_group': ['general'], 'audience': '일반인+의료진(장별 구분 필요)', 'publisher': '질병관리청', 'updated_at': '2026-02-09', 'source_url': 'https://www.kdca.go.kr/bbs/kdca/49/309908/artclView.do', 'source_file': 'data/raw/external/EXT-01_2025_Korean_CPR_Guideline.pdf', 'source_sha256': '62e84596a95eb57146b36861afa104c8a3687c8f1c966d646182dbe60cb12d2c', 'source_type': 'pdf', 'section': 'PDF p.3', 'page_numbers': [3], 'page_start': 3, 'page_end': 3, 'is_emergency_119': None, 'triage_label_reason': 'not_determined_from_text', 'triage_label_status': 'candidate_requires_human_review', 'has_contraindication': False, 'contraindication_label_status': 'not_detected_by_rules', 'rag_use': '기본소생술·AED·응급처치 관련 장을 우선 검토. 전문소생술/의료진 전용 내용은 일반인 응답 근거로 직접 사용하지 않음.', 'license_or_usage_note': '공공누리 제4유형: 출처표시·상업적 이용 금지·변경 금지. 색인/요약/배포 가능 범위는 별도 확인 필요.', 'usage_rights_review': 'required_before_public_or_commercial_use', 'indexing_recommendation': 'section_review_required', 'indexing_recommendation_reason': 'Source audience includes medical professionals; separate public-facing sections before indexing.', 'clinical_review_status': 'not_reviewed', 'extracted_at': '2026-12-04T11:45:59+09:00', 'preprocessed_at': '2026-12-04T11:46:28+09:00'}
+텍스트 필드: page_content
+텍스트 길이: 259자
+미리보기: 연 혁
+∙ 2006년 : 「공용 심폐소생술 가이드라인」(보건복지부, 대한심폐소생협회) 제정
+∙ 2011년 : 「공용 심폐소생술 가이드라인」(보건복지부, 대한심폐소생협회) 개정
+∙ 2015년 : 「2015 한국형 심폐소생술 가이드라인」 (질병관리본부, 대한심폐소생협회) 개정
+∙ 2020년 : 「2020년 한국심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+∙ 2025년 : 「2025년 한국 심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+텍스트 필드: metadata.indexing_recommendation_reason
+텍스트 길이: 96자
+미리보기: Source audience includes medical professionals; separate public-facing sections before indexing.
+
+--- 레코드 2 ---
+최상위 키: ['id', 'page_content', 'metadata']
+메타데이터: {'doc_id': 'EXT-01', 'source_doc': '2025년 한국 심폐소생술 가이드라인', 'category': 'CPR_AED', 'situation': ['cpr'], 'target_group': ['general'], 'audience': '일반인+의료진(장별 구분 필요)', 'publisher': '질병관리청', 'updated_at': '2026-02-09', 'source_url': 'https://www.kdca.go.kr/bbs/kdca/49/309908/artclView.do', 'source_file': 'data/raw/external/EXT-01_2025_Korean_CPR_Guideline.pdf', 'source_sha256': '62e84596a95eb57146b36861afa104c8a3687c8f1c966d646182dbe60cb12d2c', 'source_type': 'pdf', 'section': 'PDF p.3', 'page_numbers': [3], 'page_start': 3, 'page_end': 3, 'is_emergency_119': None, 'triage_label_reason': 'not_determined_from_text', 'triage_label_status': 'candidate_requires_human_review', 'has_contraindication': False, 'contraindication_label_status': 'not_detected_by_rules', 'rag_use': '기본소생술·AED·응급처치 관련 장을 우선 검토. 전문소생술/의료진 전용 내용은 일반인 응답 근거로 직접 사용하지 않음.', 'license_or_usage_note': '공공누리 제4유형: 출처표시·상업적 이용 금지·변경 금지. 색인/요약/배포 가능 범위는 별도 확인 필요.', 'usage_rights_review': 'required_before_public_or_commercial_use', 'indexing_recommendation': 'section_review_required', 'indexing_recommendation_reason': 'Source audience includes medical professionals; separate public-facing sections before indexing.', 'clinical_review_status': 'not_reviewed', 'extracted_at': '2026-12-04T11:45:59+09:00', 'preprocessed_at': '2026-12-04T11:46:28+09:00'}
+텍스트 필드: page_content
+텍스트 길이: 150자
+미리보기: 2015 한국형 심폐소생술 가이드라인」 (질병관리본부, 대한심폐소생협회) 개정
+∙ 2020년 : 「2020년 한국심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+∙ 2025년 : 「2025년 한국 심폐소생술 가이드라인」 (질병관리청, 대한심폐소생협회) 개정
+텍스트 필드: metadata.indexing_recommendation_reason
+텍스트 길이: 96자
+미리보기: Source audience includes medical professionals; separate public-facing sections before indexing.
+
+--- 레코드 3 ---
+최상위 키: ['id', 'page_content', 'metadata']
+메타데이터: {'doc_id': 'EXT-01', 'source_doc': '2025년 한국 심폐소생술 가이드라인', 'category': 'CPR_AED', 'situation': ['cpr'], 'target_group': ['infant', 'child'], 'audience': '일반인+의료진(장별 구분 필요)', 'publisher': '질병관리청', 'updated_at': '2026-02-09', 'source_url': 'https://www.kdca.go.kr/bbs/kdca/49/309908/artclView.do', 'source_file': 'data/raw/external/EXT-01_2025_Korean_CPR_Guideline.pdf', 'source_sha256': '62e84596a95eb57146b36861afa104c8a3687c8f1c966d646182dbe60cb12d2c', 'source_type': 'pdf', 'section': 'PDF p.4', 'page_numbers': [4], 'page_start': 4, 'page_end': 4, 'is_emergency_119': None, 'triage_label_reason': 'not_determined_from_text', 'triage_label_status': 'candidate_requires_human_review', 'has_contraindication': False, 'contraindication_label_status': 'not_detected_by_rules', 'rag_use': '기본소생술·AED·응급처치 관련 장을 우선 검토. 전문소생술/의료진 전용 내용은 일반인 응답 근거로 직접 사용하지 않음.', 'license_or_usage_note': '공공누리 제4유형: 출처표시·상업적 이용 금지·변경 금지. 색인/요약/배포 가능 범위는 별도 확인 필요.', 'usage_rights_review': 'required_before_public_or_commercial_use', 'indexing_recommendation': 'section_review_required', 'indexing_recommendation_reason': 'Source audience includes medical professionals; separate public-facing sections before indexing.', 'clinical_review_status': 'not_reviewed', 'extracted_at': '2026-12-04T11:45:59+09:00', 'preprocessed_at': '2026-12-04T11:46:28+09:00'}
+텍스트 필드: page_content
+텍스트 길이: 1,117자
+미리보기: 2025년 한국 심폐소생술 가이드라인 개정 위원
+가이드라인 개발 총괄운영위원회
+정성필(총괄위원장, 연세의대), 황성오(자문위원장, 대한심폐소생협회 이사장, 원주의대), 조규종
+(기본소생술 위원장, 한림의대), 차경철(전문소생술 위원장, 원주의대), 윤준성(소생 후 치료 위원장,
+가톨릭의대), 김도균(소아소생술 위원장, 서울의대), 심규홍(신생아소생술 위원장, 인제의대),
+오윤희(교육 및 실행 위원장, 서울아산병원), 이창희(응급처치 위원장, 남서울대), 장영빈(이해상충
+관리 위원장, 연세의대), 김태윤(전문소생술, 인하의대), 손유동(교육 및 실행, 한림의대), 이미진
+(교육 및 실행, 성빈센트병원), 이지숙(소아소생술, 아주의대), 장용수(기본소생술, 한림의대),
+정영화(신생아소생술, 서울의대), 허주선(신생아소생술, 서울의대)
+분야별 전문위원회
+∙ 기본소생술 위원회: 조규종(위원장, 한림의대), 나선경(삼성서울병원), 변효진(연세의대),
+윤종근(호남대), 장용수(한림의대), 조영
+텍스트 필드: metadata.indexing_recommendation_reason
+텍스트 길이: 96자
+미리보기: Source audience includes medical professionals; separate public-facing sections before indexing.
+
+--- 레코드 4 ---
+최상위 키: ['id', 'page_content', 'metadata']
+메타데이터: {'doc_id': 'EXT-01', 'source_doc': '2025년 한국 심폐소생술 가이드라인', 'category': 'CPR_AED', 'situation': ['cpr', 'aed'], 'target_group': ['general'], 'audience': '일반인+의료진(장별 구분 필요)', 'publisher': '질병관리청', 'updated_at': '2026-02-09', 'source_url': 'https://www.kdca.go.kr/bbs/kdca/49/309908/artclView.do', 'source_file': 'data/raw/external/EXT-01_2025_Korean_CPR_Guideline.pdf', 'source_sha256': '62e84596a95eb57146b36861afa104c8a3687c8f1c966d646182dbe60cb12d2c', 'source_type': 'pdf', 'section': 'PDF p.4', 'page_numbers': [4], 'page_start': 4, 'page_end': 4, 'is_emergency_119': None, 'triage_label_reason': 'not_determined_from_text', 'triage_label_status': 'candidate_requires_human_review', 'has_contraindication': False, 'contraindication_label_status': 'not_detected_by_rules', 'rag_use': '기본소생술·AED·응급처치 관련 장을 우선 검토. 전문소생술/의료진 전용 내용은 일반인 응답 근거로 직접 사용하지 않음.', 'license_or_usage_note': '공공누리 제4유형: 출처표시·상업적 이용 금지·변경 금지. 색인/요약/배포 가능 범위는 별도 확인 필요.', 'usage_rights_review': 'required_before_public_or_commercial_use', 'indexing_recommendation': 'section_review_required', 'indexing_recommendation_reason': 'Source audience includes medical professionals; separate public-facing sections before indexing.', 'clinical_review_status': 'not_reviewed', 'extracted_at': '2026-12-04T11:45:59+09:00', 'preprocessed_at': '2026-12-04T11:46:28+09:00'}
+텍스트 필드: page_content
+텍스트 길이: 149자
+미리보기: 위원회: 오윤희(위원장, 서울아산병원), 나상훈(서울의대), 문준동(공주대),
+손유동(한림의대), 윤희제(서울대학교병원), 정 훈(경북의대)
+∙ 응급처치 위원회: 이창희(위원장, 남서울대), 우선희(가톨릭의대), 이명렬(백석대), 이태헌
+(한림의대), 지현경(백석대)
+텍스트 필드: metadata.indexing_recommendation_reason
+텍스트 길이: 96자
+미리보기: Source audience includes medical professionals; separate public-facing sections before indexing.
+
+--- 레코드 5 ---
+최상위 키: ['id', 'page_content', 'metadata']
+메타데이터: {'doc_id': 'EXT-01', 'source_doc': '2025년 한국 심폐소생술 가이드라인', 'category': 'CPR_AED', 'situation': ['cpr'], 'target_group': ['infant', 'child'], 'audience': '일반인+의료진(장별 구분 필요)', 'publisher': '질병관리청', 'updated_at': '2026-02-09', 'source_url': 'https://www.kdca.go.kr/bbs/kdca/49/309908/artclView.do', 'source_file': 'data/raw/external/EXT-01_2025_Korean_CPR_Guideline.pdf', 'source_sha256': '62e84596a95eb57146b36861afa104c8a3687c8f1c966d646182dbe60cb12d2c', 'source_type': 'pdf', 'section': 'PDF p.5', 'page_numbers': [5], 'page_start': 5, 'page_end': 5, 'is_emergency_119': None, 'triage_label_reason': 'not_determined_from_text', 'triage_label_status': 'candidate_requires_human_review', 'has_contraindication': False, 'contraindication_label_status': 'not_detected_by_rules', 'rag_use': '기본소생술·AED·응급처치 관련 장을 우선 검토. 전문소생술/의료진 전용 내용은 일반인 응답 근거로 직접 사용하지 않음.', 'license_or_usage_note': '공공누리 제4유형: 출처표시·상업적 이용 금지·변경 금지. 색인/요약/배포 가능 범위는 별도 확인 필요.', 'usage_rights_review': 'required_before_public_or_commercial_use', 'indexing_recommendation': 'section_review_required', 'indexing_recommendation_reason': 'Source audience includes medical professionals; separate public-facing sections before indexing.', 'clinical_review_status': 'not_reviewed', 'extracted_at': '2026-12-04T11:45:59+09:00', 'preprocessed_at': '2026-12-04T11:46:28+09:00'}
+텍스트 필드: page_content
+텍스트 길이: 1,191자
+미리보기: 근거검토 전문위원
+∙ 기본소생술 분야: 나선경(삼성서울병원), 변효진(연세의대), 윤종근(호남대), 장용수(한림의대),
+조규종(한림의대), 조영석(한림의대), 좌경림(인하의대)
+∙ 전문소생술 분야: 김동혁(이화의대), 김태윤(인하의대), 송 영(연세의대), 위 진(가천의대), 이명렬
+(백석대), 이병국(전남의대), 이병헌(강남세브란스병원), 이한나(서울의대), 정우진(원주의대),
+차경철(원주의대)
+∙ 소생 후 치료 분야: 강민주(경일대), 김민철(전남의대), 김수현(가톨릭의대), 김용수(서울의대),
+김윤정(울산의대), 김준성(울산의대), 김태균(서울의대), 김효준(가톨릭의대), 민진홍(충남의대),
+박정수(충남의대), 박 진(울산의대), 오상훈(가톨릭의대), 오제혁(서울성애병원), 윤병길(건양대),
+이동훈(전남의대), 임용환(전남의대), 정경운(전남의대), 조영재(서울의대), 추빛나(강남세브란스병원)
+∙ 소아소생술 분야: 김도균(서울의대), 김경훈(서울의대), 김진태(서울의대), 나재
+텍스트 필드: metadata.indexing_recommendation_reason
+텍스트 길이: 96자
+미리보기: Source audience includes medical professionals; separate public-facing sections before indexing.
