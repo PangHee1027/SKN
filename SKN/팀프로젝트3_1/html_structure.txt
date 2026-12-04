@@ -1,0 +1,375 @@
+
+==========================================================================================
+EXT-02_Airway_Obstruction.html
+title=심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청
+raw_bytes=163,933, body_text_chars=4,919
+
+[Known semantic/content selectors]
+article                chars=   146 <article id='' class='src-subject-wrap'>
+  preview=주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색
+#container             chars= 2,796 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보
+
+[Headings]
+h4: 필요한 건강정보 를 검색해보세요! | parent=<div id='' class='src-conRight'>
+h1: 해외기관 | parent=<div id='' class='popup-head'>
+h1: 유관기관 | parent=<div id='' class='popup-head'>
+h1: 정부기관 | parent=<div id='' class='popup-head'>
+h2: 건강정보 | parent=<div id='' class='header'>
+h3: 건강정보 | parent=<li id='' class='column'>
+h3: 생애주기별 건강정보 | parent=<li id='' class='column'>
+h3: 심뇌혈관질환정보 | parent=<li id='' class='column'>
+h3: 약품/식품정보 | parent=<li id='' class='column'>
+h3: 장애/재활정보 | parent=<li id='' class='column'>
+h3: 희귀질환정보 | parent=<li id='' class='column'>
+h3: 암정보 | parent=<li id='' class='column'>
+h3: 응급상황정보 | parent=<li id='' class='column'>
+h3: 해외감염병정보 | parent=<li id='' class='column'>
+h3: 정신건강정보 | parent=<li id='' class='column'>
+h3: 건강위해정보 | parent=<li id='' class='column'>
+h2: 만성질환건강통계 | parent=<div id='' class='header'>
+h3: 만성질환건강통계 | parent=<li id='' class='column.b0'>
+h2: 의료기관정보 | parent=<div id='' class='header'>
+h3: 검진기관 | parent=<li id='' class='column'>
+h3: 병원약국 | parent=<li id='' class='column'>
+h3: 권역심뇌혈관질환센터 | parent=<li id='' class='column.nav230'>
+h3: 권역응급의료센터 | parent=<li id='' class='column.nav230.b0'>
+h2: 알림정보 | parent=<div id='' class='header'>
+h3: 건강소식 | parent=<li id='' class='column'>
+h3: 알기쉬운 건강용어 | parent=<li id='' class='column'>
+h3: 건강교육 자료실 | parent=<li id='' class='column'>
+h3: 미디어 자료실 | parent=<li id='' class='column'>
+h2: 소개마당 | parent=<div id='' class='header'>
+h3: 소개 | parent=<li id='' class='column'>
+h3: 이용안내 | parent=<li id='' class='column'>
+h3: 건강담기 | parent=<li id='' class='column'>
+h3: OpenAPI 신청 | parent=<li id='' class='column'>
+h3: 공지사항 | parent=<li id='' class='column'>
+h3: 관련링크 | parent=<li id='' class='column'>
+h3: 고객문의 | parent=<li id='' class='column.b0'>
+h3: 사이트맵 | parent=<li id='' class='column'>
+h1: 질병관리청-국가건강정보포털 | parent=<div id='' class='m-top'>
+h2: 건강정보 | parent=<div id='accordian' class=''>
+h3: 건강정보 | parent=<li id='menu1-1' class='active'>
+h3: 생애주기별 건강정보 | parent=<li id='menu1-2-age' class=''>
+h3: 심뇌혈관질환정보 | parent=<li id='menu1-2' class=''>
+h4: 뇌혈관질환 | parent=<li id='menu1-2-1' class=''>
+h4: 심혈관질환 | parent=<li id='menu1-2-2' class=''>
+h3: 약품/식품정보 | parent=<li id='menu1-3' class=''>
+h3: 장애/재활정보 | parent=<li id='menu1-4' class=''>
+h3: 희귀질환정보 | parent=<li id='menu1-5' class=''>
+h3: 암정보 | parent=<li id='menu1-6' class=''>
+h3: 응급상황정보 | parent=<li id='menu1-7' class=''>
+h3: 해외감염병정보 | parent=<li id='menu1-8' class=''>
+h3: 정신건강정보 | parent=<li id='menu1-9' class=''>
+h2: 심폐소생술(이물질에 의한 기도폐쇄의 처치) | parent=<div id='' class='data-content'>
+h3: 요약문 | parent=<div id='contentsDiv1' class='contents-Div'>
+h3: 개요 | parent=<div id='contentsDiv2' class='contents-Div'>
+h3: 치료 방법 | parent=<div id='contentsDiv3' class='contents-Div'>
+h3: 참고문헌 | parent=<div id='contentsDiv4' class='contents-Div'>
+h2: 이런 정보도 있어요! | parent=<div id='' class='info-header'>
+
+[Largest div/section elements]
+chars= 4,414 <div id='wrap' class=''>
+  preview=이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 알림정보 건강소식 • 이달의 건강정보 • 카드뉴스 • 건강정보 Q&A • 뉴스레터 알기쉬운 건강용어 건강교육 자료실 • 자료실 검색 • 자료 등록 • 이용안내 미디어 자료실 • 이미지 자료실 • 동영상 자료실 소개마당 소개마당 소개
+chars= 2,796 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2023-05-30 업데이트 
+chars= 2,691 <div id='' class='contents-wrap'>
+  preview=건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2023-05-30 업데이트 : 2026-05-21 조회 : 78106 정보신청 : 357 심폐소생술(이물질에 의한 기도폐쇄의 처치) 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드
+chars= 2,520 <div id='sub-content' class='sub-content.main'>
+  preview=건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2023-05-30 업데이트 : 2026-05-21 조회 : 78106 정보신청 : 357 심폐소생술(이물질에 의한 기도폐쇄의 처치) 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 
+chars= 2,481 <div id='' class='data-content'>
+  preview=등록일자 : 2023-05-30 업데이트 : 2026-05-21 조회 : 78106 정보신청 : 357 심폐소생술(이물질에 의한 기도폐쇄의 처치) 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도
+chars= 2,343 <div id='' class='hd-contents'>
+  preview=본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성인이나 1세 이상의 소아 환자를 발견하면 즉시 등 두드리기를 시행합니다. • 만약 등 두드리기
+chars= 2,267 <div id='print-content' class=''>
+  preview=• 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성인이나 1세 이상의 소아 환자를 발견하면 즉시 등 두드리기를 시행합니다. • 만약 등 두드리기를 5회 연속 시행한 후에도 효과가 없다면 5회의 복부 밀어내기를 시행합니다. • 1세 미만의 영아 환자라면 가슴 밀어내기를 시행합니다.
+chars= 1,468 <div id='contentsDiv3' class='contents-Div'>
+  preview=치료 방법 [기도폐쇄의 처치방법] 음식물에 의한 질식 사고 시에는 다른 사람에게 119 신고를 부탁하고, 즉시 다음 방법을 시도합니다. 1. 의식이 있는 경우 성인이나 1세 이상의 소아가 가벼운 기도폐쇄 증상을 보이면서 기침을 크게 하고 있다면, 환자의 자발적인 기침과 숨쉬기 위한 노력을 방해하지 말아야 합니다. 하지만, 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하면 즉시 등 두드리기를 시행해야 합니다. 등 두드리기를 5회 연속 시행한 후에도 효과가 없으면 복부 밀어내기(하임리히법)를 5회 시행합니다. 복부 밀어내기(하임리히법)는 다음과 같이 시행합니
+chars=   619 <div id='footer' class=''>
+  preview=개인정보처리방침 개인정보이용안내 저작권정책 및 웹접근성 해외기관 유관기관 정부기관 해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양
+chars=   588 <div id='' class='footer-box'>
+  preview=해외기관 유관기관 정부기관 해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액
+
+==========================================================================================
+EXT-03_Burns.html
+title=화상 | 국가건강정보포털 | 질병관리청
+raw_bytes=176,341, body_text_chars=7,943
+
+[Known semantic/content selectors]
+article                chars=   146 <article id='' class='src-subject-wrap'>
+  preview=주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색
+#container             chars= 5,820 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보
+
+[Headings]
+h4: 필요한 건강정보 를 검색해보세요! | parent=<div id='' class='src-conRight'>
+h1: 해외기관 | parent=<div id='' class='popup-head'>
+h1: 유관기관 | parent=<div id='' class='popup-head'>
+h1: 정부기관 | parent=<div id='' class='popup-head'>
+h2: 건강정보 | parent=<div id='' class='header'>
+h3: 건강정보 | parent=<li id='' class='column'>
+h3: 생애주기별 건강정보 | parent=<li id='' class='column'>
+h3: 심뇌혈관질환정보 | parent=<li id='' class='column'>
+h3: 약품/식품정보 | parent=<li id='' class='column'>
+h3: 장애/재활정보 | parent=<li id='' class='column'>
+h3: 희귀질환정보 | parent=<li id='' class='column'>
+h3: 암정보 | parent=<li id='' class='column'>
+h3: 응급상황정보 | parent=<li id='' class='column'>
+h3: 해외감염병정보 | parent=<li id='' class='column'>
+h3: 정신건강정보 | parent=<li id='' class='column'>
+h3: 건강위해정보 | parent=<li id='' class='column'>
+h2: 만성질환건강통계 | parent=<div id='' class='header'>
+h3: 만성질환건강통계 | parent=<li id='' class='column.b0'>
+h2: 의료기관정보 | parent=<div id='' class='header'>
+h3: 검진기관 | parent=<li id='' class='column'>
+h3: 병원약국 | parent=<li id='' class='column'>
+h3: 권역심뇌혈관질환센터 | parent=<li id='' class='column.nav230'>
+h3: 권역응급의료센터 | parent=<li id='' class='column.nav230.b0'>
+h2: 알림정보 | parent=<div id='' class='header'>
+h3: 건강소식 | parent=<li id='' class='column'>
+h3: 알기쉬운 건강용어 | parent=<li id='' class='column'>
+h3: 건강교육 자료실 | parent=<li id='' class='column'>
+h3: 미디어 자료실 | parent=<li id='' class='column'>
+h2: 소개마당 | parent=<div id='' class='header'>
+h3: 소개 | parent=<li id='' class='column'>
+h3: 이용안내 | parent=<li id='' class='column'>
+h3: 건강담기 | parent=<li id='' class='column'>
+h3: OpenAPI 신청 | parent=<li id='' class='column'>
+h3: 공지사항 | parent=<li id='' class='column'>
+h3: 관련링크 | parent=<li id='' class='column'>
+h3: 고객문의 | parent=<li id='' class='column.b0'>
+h3: 사이트맵 | parent=<li id='' class='column'>
+h1: 질병관리청-국가건강정보포털 | parent=<div id='' class='m-top'>
+h2: 건강정보 | parent=<div id='accordian' class=''>
+h3: 건강정보 | parent=<li id='menu1-1' class='active'>
+h3: 생애주기별 건강정보 | parent=<li id='menu1-2-age' class=''>
+h3: 심뇌혈관질환정보 | parent=<li id='menu1-2' class=''>
+h4: 뇌혈관질환 | parent=<li id='menu1-2-1' class=''>
+h4: 심혈관질환 | parent=<li id='menu1-2-2' class=''>
+h3: 약품/식품정보 | parent=<li id='menu1-3' class=''>
+h3: 장애/재활정보 | parent=<li id='menu1-4' class=''>
+h3: 희귀질환정보 | parent=<li id='menu1-5' class=''>
+h3: 암정보 | parent=<li id='menu1-6' class=''>
+h3: 응급상황정보 | parent=<li id='menu1-7' class=''>
+h3: 해외감염병정보 | parent=<li id='menu1-8' class=''>
+h3: 정신건강정보 | parent=<li id='menu1-9' class=''>
+h2: 화상 | parent=<div id='' class='data-content'>
+h3: 요약문 | parent=<div id='contentsDiv1' class='contents-Div'>
+h3: 개요 | parent=<div id='contentsDiv2' class='contents-Div'>
+h3: 개요-정의 | parent=<div id='contentsDiv3' class='contents-Div'>
+h3: 개요-종류 | parent=<div id='contentsDiv4' class='contents-Div'>
+h3: 개요-원인 | parent=<div id='contentsDiv5' class='contents-Div'>
+h3: 개요-경과 및 예후 | parent=<div id='contentsDiv6' class='contents-Div'>
+h3: 개요-병태생리 | parent=<div id='contentsDiv7' class='contents-Div'>
+h3: 역학 및 통계 | parent=<div id='contentsDiv8' class='contents-Div'>
+h3: 증상 | parent=<div id='contentsDiv9' class='contents-Div'>
+h3: 진단 및 검사 | parent=<div id='contentsDiv10' class='contents-Div'>
+h3: 치료 | parent=<div id='contentsDiv11' class='contents-Div'>
+h3: 합병증 | parent=<div id='contentsDiv12' class='contents-Div'>
+h3: 위험요인 및 예방 | parent=<div id='contentsDiv13' class='contents-Div'>
+h3: 생활습관 관리 | parent=<div id='contentsDiv14' class='contents-Div'>
+h3: 자주하는 질문 | parent=<div id='contentsDiv15' class='contents-Div2'>
+h3: 참고문헌 | parent=<div id='contentsDiv16' class='contents-Div'>
+
+[Largest div/section elements]
+chars= 7,438 <div id='wrap' class=''>
+  preview=이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 알림정보 건강소식 • 이달의 건강정보 • 카드뉴스 • 건강정보 Q&A • 뉴스레터 알기쉬운 건강용어 건강교육 자료실 • 자료실 검색 • 자료 등록 • 이용안내 미디어 자료실 • 이미지 자료실 • 동영상 자료실 소개마당 소개마당 소개
+chars= 5,820 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2024-07-30 업데이트 
+chars= 5,715 <div id='' class='contents-wrap'>
+  preview=건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2024-07-30 업데이트 : 2026-06-04 조회 : 60380 정보신청 : 288 화상 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하
+chars= 5,544 <div id='sub-content' class='sub-content.main'>
+  preview=건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2024-07-30 업데이트 : 2026-06-04 조회 : 60380 정보신청 : 288 화상 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 화상 요약문 '이것만은 꼭 기억하세요' • 화상은 침범 깊이에 따라 1도부터 4도 화상으로 구분됩니다. • 피부의 얕은 층인 표피만 침범한 경우 1도 화상, 피부의 깊은 층인 진피까지 침범한 경우 2도 화상, 피부 전층과 피하지방층까지 침범한
+chars= 5,523 <div id='' class='data-content'>
+  preview=등록일자 : 2024-07-30 업데이트 : 2026-06-04 조회 : 60380 정보신청 : 288 화상 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 화상 요약문 '이것만은 꼭 기억하세요' • 화상은 침범 깊이에 따라 1도부터 4도 화상으로 구분됩니다. • 피부의 얕은 층인 표피만 침범한 경우 1도 화상, 피부의 깊은 층인 진피까지 침범한 경우 2도 화상, 피부 전층과 피하지방층까지 침범한 경우 3도 화상, 피부 전층, 피하지
+chars= 5,406 <div id='' class='hd-contents'>
+  preview=본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 화상 요약문 '이것만은 꼭 기억하세요' • 화상은 침범 깊이에 따라 1도부터 4도 화상으로 구분됩니다. • 피부의 얕은 층인 표피만 침범한 경우 1도 화상, 피부의 깊은 층인 진피까지 침범한 경우 2도 화상, 피부 전층과 피하지방층까지 침범한 경우 3도 화상, 피부 전층, 피하지방층뿐만 아니라 근육, 뼈 등 더 깊은 조직까지 침범한 경우 4도 화상으로 분류합니다. • 화상에 대한 응급 
+chars= 5,330 <div id='print-content' class=''>
+  preview=• 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 화상 요약문 '이것만은 꼭 기억하세요' • 화상은 침범 깊이에 따라 1도부터 4도 화상으로 구분됩니다. • 피부의 얕은 층인 표피만 침범한 경우 1도 화상, 피부의 깊은 층인 진피까지 침범한 경우 2도 화상, 피부 전층과 피하지방층까지 침범한 경우 3도 화상, 피부 전층, 피하지방층뿐만 아니라 근육, 뼈 등 더 깊은 조직까지 침범한 경우 4도 화상으로 분류합니다. • 화상에 대한 응급 처치는 화상이 더 이상 진행되지 않도록 환자를 안전한 곳으로 옮기는 것이 가장 먼저이며, 화상 부위를 흐르는 찬물로 20분 이상 식히고 
+chars= 1,087 <div id='contentsDiv11' class='contents-Div'>
+  preview=치료 화상에 대한 응급 처치는 화상이 더 이상 진행되지 않도록 환자를 안전한 곳으로 옮기는 것이 우선입니다. 이후 환부를 흐르는 찬물로 20분 이상 식힙니다. 물집은 터뜨리지 않습니다. 시계, 반지, 목걸이 등 장신구는 피부가 부어오르기 전에 최대한 빨리 제거합니다. 화학 약품에 의한 화상의 경우 약품이 묻은 의류와 신발 등을 즉시 제거하고, 화학 약품이 제거될 때까지 흐르는 찬물로 계속 씻어냅니다. 만약 약품이 눈에 들어간 경우 손가락으로 눈꺼풀을 충분히 벌리고, 너무 세지 않은 흐르는 물로 눈을 씻어 화학약품을 씻어냅니다. 이 때 씻어낸 물이 화학약품이 닿지 않은
+chars=   637 <div id='contentsDiv6' class='contents-Div'>
+  preview=개요-경과 및 예후 1도 화상의 경우 흉터 없이 좋아지고, 얕은 2도 화상도 적절한 치료를 받으면 약 2주 이내로 좋아지며 흉터의 위험이 낮습니다. 깊은 2도 화상은 3주 이상의 비교적 긴 회복기간이 필요하며 흉터와 색소 침착을 흔히 남깁니다. 3도 이상의 화상은 장기간 치료가 필요하며 침범 부위가 넓을수록 필요한 치료 기간이 길어집니다. 괴사된 조직에서 이차 감염이 쉽게 생길 수 있으며, 피부 위축이나 비후성 흉터 등의 반흔이 남습니다. 관절 부위에 화상을 입으면 화상으로 인해 관절 주위 조직이 굳어 움직이는 데 제약이 생깁니다. 밀폐된 장소에서의 화재와 같은 경우
+chars=   619 <div id='footer' class=''>
+  preview=개인정보처리방침 개인정보이용안내 저작권정책 및 웹접근성 해외기관 유관기관 정부기관 해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양
+
+==========================================================================================
+EXT-04_Fracture.html
+title=골절 | 국가건강정보포털 | 질병관리청
+raw_bytes=181,547, body_text_chars=8,985
+
+[Known semantic/content selectors]
+article                chars=   146 <article id='' class='src-subject-wrap'>
+  preview=주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색
+#container             chars= 6,862 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보
+
+[Headings]
+h4: 필요한 건강정보 를 검색해보세요! | parent=<div id='' class='src-conRight'>
+h1: 해외기관 | parent=<div id='' class='popup-head'>
+h1: 유관기관 | parent=<div id='' class='popup-head'>
+h1: 정부기관 | parent=<div id='' class='popup-head'>
+h2: 건강정보 | parent=<div id='' class='header'>
+h3: 건강정보 | parent=<li id='' class='column'>
+h3: 생애주기별 건강정보 | parent=<li id='' class='column'>
+h3: 심뇌혈관질환정보 | parent=<li id='' class='column'>
+h3: 약품/식품정보 | parent=<li id='' class='column'>
+h3: 장애/재활정보 | parent=<li id='' class='column'>
+h3: 희귀질환정보 | parent=<li id='' class='column'>
+h3: 암정보 | parent=<li id='' class='column'>
+h3: 응급상황정보 | parent=<li id='' class='column'>
+h3: 해외감염병정보 | parent=<li id='' class='column'>
+h3: 정신건강정보 | parent=<li id='' class='column'>
+h3: 건강위해정보 | parent=<li id='' class='column'>
+h2: 만성질환건강통계 | parent=<div id='' class='header'>
+h3: 만성질환건강통계 | parent=<li id='' class='column.b0'>
+h2: 의료기관정보 | parent=<div id='' class='header'>
+h3: 검진기관 | parent=<li id='' class='column'>
+h3: 병원약국 | parent=<li id='' class='column'>
+h3: 권역심뇌혈관질환센터 | parent=<li id='' class='column.nav230'>
+h3: 권역응급의료센터 | parent=<li id='' class='column.nav230.b0'>
+h2: 알림정보 | parent=<div id='' class='header'>
+h3: 건강소식 | parent=<li id='' class='column'>
+h3: 알기쉬운 건강용어 | parent=<li id='' class='column'>
+h3: 건강교육 자료실 | parent=<li id='' class='column'>
+h3: 미디어 자료실 | parent=<li id='' class='column'>
+h2: 소개마당 | parent=<div id='' class='header'>
+h3: 소개 | parent=<li id='' class='column'>
+h3: 이용안내 | parent=<li id='' class='column'>
+h3: 건강담기 | parent=<li id='' class='column'>
+h3: OpenAPI 신청 | parent=<li id='' class='column'>
+h3: 공지사항 | parent=<li id='' class='column'>
+h3: 관련링크 | parent=<li id='' class='column'>
+h3: 고객문의 | parent=<li id='' class='column.b0'>
+h3: 사이트맵 | parent=<li id='' class='column'>
+h1: 질병관리청-국가건강정보포털 | parent=<div id='' class='m-top'>
+h2: 건강정보 | parent=<div id='accordian' class=''>
+h3: 건강정보 | parent=<li id='menu1-1' class='active'>
+h3: 생애주기별 건강정보 | parent=<li id='menu1-2-age' class=''>
+h3: 심뇌혈관질환정보 | parent=<li id='menu1-2' class=''>
+h4: 뇌혈관질환 | parent=<li id='menu1-2-1' class=''>
+h4: 심혈관질환 | parent=<li id='menu1-2-2' class=''>
+h3: 약품/식품정보 | parent=<li id='menu1-3' class=''>
+h3: 장애/재활정보 | parent=<li id='menu1-4' class=''>
+h3: 희귀질환정보 | parent=<li id='menu1-5' class=''>
+h3: 암정보 | parent=<li id='menu1-6' class=''>
+h3: 응급상황정보 | parent=<li id='menu1-7' class=''>
+h3: 해외감염병정보 | parent=<li id='menu1-8' class=''>
+h3: 정신건강정보 | parent=<li id='menu1-9' class=''>
+h2: 골절 | parent=<div id='' class='data-content'>
+h3: 요약문 | parent=<div id='contentsDiv1' class='contents-Div'>
+h3: 개요 | parent=<div id='contentsDiv2' class='contents-Div'>
+h3: 개요-종류 | parent=<div id='contentsDiv3' class='contents-Div'>
+h3: 증상 | parent=<div id='contentsDiv4' class='contents-Div'>
+h3: 진단 및 검사 | parent=<div id='contentsDiv5' class='contents-Div'>
+h3: 치료 | parent=<div id='contentsDiv6' class='contents-Div'>
+h3: 합병증 | parent=<div id='contentsDiv7' class='contents-Div'>
+h3: 자주하는 질문 | parent=<div id='contentsDiv8' class='contents-Div2'>
+h3: 참고문헌 | parent=<div id='contentsDiv9' class='contents-Div'>
+
+[Largest div/section elements]
+chars= 8,480 <div id='wrap' class=''>
+  preview=이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 알림정보 건강소식 • 이달의 건강정보 • 카드뉴스 • 건강정보 Q&A • 뉴스레터 알기쉬운 건강용어 건강교육 자료실 • 자료실 검색 • 자료 등록 • 이용안내 미디어 자료실 • 이미지 자료실 • 동영상 자료실 소개마당 소개마당 소개
+chars= 6,862 <div id='container' class='view-con'>
+  preview=건강정보 건강정보 생애주기별 건강정보 심혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염정보 정신건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2020-07-16 업데이트 
+chars= 6,757 <div id='' class='contents-wrap'>
+  preview=건강정보 건강정보 건강문제 치료방법 검사방법 생활습관 관리 생애주기별 건강정보 청소년 건강정보 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 뇌졸중에 대해서 뇌졸중 이후의 삶 심혈관질환 심근경색에 대해서 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2020-07-16 업데이트 : 2026-05-12 조회 : 113979 정보신청 : 392 골절 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담
+chars= 6,586 <div id='sub-content' class='sub-content.main'>
+  preview=건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2020-07-16 업데이트 : 2026-05-12 조회 : 113979 정보신청 : 392 골절 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 골절 요약문 '이것만은 꼭 기억하세요' • 뼈는 우리 몸의 중요한 지지 구조로서, 중요한 장기를 보호하고 혈액을 만들어내며, 이동을 가능하게 합니다. • 골절이 되면 심한 통증이 나타나고, 골절 부위의 비정상적 흔들림이나 모양 변화, 부종,
+chars= 6,565 <div id='' class='data-content'>
+  preview=등록일자 : 2020-07-16 업데이트 : 2026-05-12 조회 : 113979 정보신청 : 392 골절 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 골절 요약문 '이것만은 꼭 기억하세요' • 뼈는 우리 몸의 중요한 지지 구조로서, 중요한 장기를 보호하고 혈액을 만들어내며, 이동을 가능하게 합니다. • 골절이 되면 심한 통증이 나타나고, 골절 부위의 비정상적 흔들림이나 모양 변화, 부종, 감각 손상 등이 나타날 수 있습니다.
+chars= 6,447 <div id='' class='hd-contents'>
+  preview=본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 골절 요약문 '이것만은 꼭 기억하세요' • 뼈는 우리 몸의 중요한 지지 구조로서, 중요한 장기를 보호하고 혈액을 만들어내며, 이동을 가능하게 합니다. • 골절이 되면 심한 통증이 나타나고, 골절 부위의 비정상적 흔들림이나 모양 변화, 부종, 감각 손상 등이 나타날 수 있습니다. • 골절의 치료는 부러진 뼈의 위치를 바로잡아 통증을 줄이고, 뼈가 잘 아물어 붙도록 도와 신체 기능을 회복시
+chars= 6,371 <div id='print-content' class=''>
+  preview=• 슈퍼클래스 : 질병 및 장애 • 콘텐츠명 : 골절 요약문 '이것만은 꼭 기억하세요' • 뼈는 우리 몸의 중요한 지지 구조로서, 중요한 장기를 보호하고 혈액을 만들어내며, 이동을 가능하게 합니다. • 골절이 되면 심한 통증이 나타나고, 골절 부위의 비정상적 흔들림이나 모양 변화, 부종, 감각 손상 등이 나타날 수 있습니다. • 골절의 치료는 부러진 뼈의 위치를 바로잡아 통증을 줄이고, 뼈가 잘 아물어 붙도록 도와 신체 기능을 회복시킵니다. • 골절의 응급 처치는 골절 부위의 부목 고정이며, 본 치료는 크게 비수술적 방법과 수술적 방법이 있습니다. • 골절의 합병증으
+chars= 1,591 <div id='contentsDiv6' class='contents-Div'>
+  preview=치료 골절의 치료는 부러진 뼈의 위치를 바로잡아 환자의 통증을 감소시키고, 유합(골절된 뼈가 아물어 붙음)을 도와 신체 기능을 회복시킵니다. 이는 골절 이후에 발생 가능한 합병증을 예방합니다. 골절의 치료 방법은 응급 처치와 본 치료로 구분할 수 있습니다. 1. 응급 처치 가장 먼저 시행해야 할 중요한 응급 처치는 골절 부위의 부목 고정입니다. 부목 고정이 반드시 필요한 이유는 부러진 팔다리가 흔들리거나 꺾여 골절된 뼈의 날카로운 끝 부분이 주위에 있는 근육, 혈관, 신경 등의 연부 조직에 2차 손상을 주기 때문입니다. 또한 부목 고정은 통증을 줄여주고, 지방 색전증
+chars= 1,187 <div id='contentsDiv7' class='contents-Div'>
+  preview=합병증 1. 혈관, 신경 손상 뼈가 부러지면 날카로운 골절 면이 주변을 지나가는 주요 혈관이나 신경에 손상을 줄 수 있습니다. 혈관이나 신경이 손상되면 저림 증세, 마비 등이 나타날 수 있습니다. 2. 지방 색전증 뼈가 골절되면 뼈 속의 골수에서 미세한 지방 조직이 혈류를 통하여 폐, 뇌, 심장 및 신장 등의 중요 장기에 손상을 주어 급격한 호흡 장애를 비롯한 중증의 증상을 일으킬 수 있습니다. 지방 색전증을 최소화시키기 위해 골절 부위를 부목 등으로 고정해 주어야 하며, 과도한 움직임은 증상을 악화시킬 수 있으므로 불필요한 이동은 피하는 것이 좋습니다. 3. 구획증
+chars=   823 <div id='contentsDiv5' class='contents-Div'>
+  preview=진단 및 검사 골절의 증상으로 병원을 방문하면, 의사는 환자의 증상을 기초로 진찰을 합니다. 진찰이 끝나고 단순 방사선 사진(X-ray)을 촬영하며, 필요 시 컴퓨터 단층 촬영(Computed tomography, CT) 등의 특수 검사를 시행합니다. 1. 병력 조사(문진) 골절 당시의 상황, 증상의 발생 시기와 심한 정도, 과거 병력, 일반 건강 상태 등을 의사에게 전달합니다. 특히 추락했다면 떨어진 높이, 교통사고를 당했다면 당시 차량의 속도 등을 자세히 전달합니다. 일반적으로 골절을 일으킨 외력의 크기는 뼈 손상 정도와 비례하기 때문에 골절이 발생했을 때의 상황
+
+==========================================================================================
+EXT-09_Heat_Illness.html
+title=이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청
+raw_bytes=155,777, body_text_chars=5,969
+
+[Known semantic/content selectors]
+article                chars=   146 <article id='' class='src-subject-wrap'>
+  preview=주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 필터 검색
+#container             chars= 3,987 <div id='container' class=''>
+  preview=알림정보 건강소식 이달의 건강정보 카드뉴스 건강정보 Q&A 뉴스레터 알기쉬운 건강용어 건강교육 자료실 자료실 검색 자료 등록 이용안내 미디어 자료실 이미지 자료실 동영상 자료실 알림정보 건강소식 알기쉬운 건강용어 건강교육 자료실 미디어자료실 건강소식 이달의 건강정보 카드뉴스 건강정보 Q&A 뉴스레터 이달의 건강정보 이달의 건강정보 가 작게 보통 크게 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 2025-07 열사병부터 열탈진까지, 온열질환 이렇게 예방하세
+.content               chars= 3,603 <li id='thtimtCntntsClInfo_711' class='content'>
+  preview=열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 무더운 여름철, 뜨거운 햇볕 아래 활동하다 보면 우리 몸의 체온이 급격히 올라가면서 건강에 문제가 생길 수 있습니다. 이처럼 열에 장시간 노출될 경우 발생하는 질환을 '온열질환'이라고 합니다. 온열질환은 두통, 어지러움, 근육경련, 피로감, 의식 저하 등 다양한 증상을 일으킬 수 있으며, 심한 경우에는 생명을 위협할 수도 있어 각별한 주의와 예방이 필요합니다. 이달의 건강정보에서는 뜨거운 여름철을 안전하게 보내
+
+[Headings]
+h4: 필요한 건강정보 를 검색해보세요! | parent=<div id='' class='src-conRight'>
+h1: 해외기관 | parent=<div id='' class='popup-head'>
+h1: 유관기관 | parent=<div id='' class='popup-head'>
+h1: 정부기관 | parent=<div id='' class='popup-head'>
+h2: 건강정보 | parent=<div id='' class='header'>
+h3: 건강정보 | parent=<li id='' class='column'>
+h3: 생애주기별 건강정보 | parent=<li id='' class='column'>
+h3: 심뇌혈관질환정보 | parent=<li id='' class='column'>
+h3: 약품/식품정보 | parent=<li id='' class='column'>
+h3: 장애/재활정보 | parent=<li id='' class='column'>
+h3: 희귀질환정보 | parent=<li id='' class='column'>
+h3: 암정보 | parent=<li id='' class='column'>
+h3: 응급상황정보 | parent=<li id='' class='column'>
+h3: 해외감염병정보 | parent=<li id='' class='column'>
+h3: 정신건강정보 | parent=<li id='' class='column'>
+h3: 건강위해정보 | parent=<li id='' class='column'>
+h2: 만성질환건강통계 | parent=<div id='' class='header'>
+h3: 만성질환건강통계 | parent=<li id='' class='column.b0'>
+h2: 의료기관정보 | parent=<div id='' class='header'>
+h3: 검진기관 | parent=<li id='' class='column'>
+h3: 병원약국 | parent=<li id='' class='column'>
+h3: 권역심뇌혈관질환센터 | parent=<li id='' class='column.nav230'>
+h3: 권역응급의료센터 | parent=<li id='' class='column.nav230.b0'>
+h2: 알림정보 | parent=<div id='' class='header'>
+h3: 건강소식 | parent=<li id='' class='column'>
+h3: 알기쉬운 건강용어 | parent=<li id='' class='column'>
+h3: 건강교육 자료실 | parent=<li id='' class='column'>
+h3: 미디어 자료실 | parent=<li id='' class='column'>
+h2: 소개마당 | parent=<div id='' class='header'>
+h3: 소개 | parent=<li id='' class='column'>
+h3: 이용안내 | parent=<li id='' class='column'>
+h3: 건강담기 | parent=<li id='' class='column'>
+h3: OpenAPI 신청 | parent=<li id='' class='column'>
+h3: 공지사항 | parent=<li id='' class='column'>
+h3: 관련링크 | parent=<li id='' class='column'>
+h3: 고객문의 | parent=<li id='' class='column.b0'>
+h3: 사이트맵 | parent=<li id='' class='column'>
+h1: 질병관리청-국가건강정보포털 | parent=<div id='' class='m-top'>
+h2: 알림정보 | parent=<div id='accordian' class=''>
+h3: 건강소식 | parent=<li id='menu4-1' class='active'>
+h3: 알기쉬운 건강용어 | parent=<li id='menu4-2' class='active'>
+h3: 건강교육 자료실 | parent=<li id='menu4-3' class='active'>
+h3: 미디어 자료실 | parent=<li id='menu4-4' class='active'>
+h2: 이달의 건강정보 | parent=<div id='sub-content' class='title'>
+h4: 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! | parent=<div id='' class='board-contents'>
+h4: 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! | parent=<span id='' class='title-html'>
+h4: 관련 건강정보 | parent=<li id='' class='relateCntnts'>
+
+[Largest div/section elements]
+chars= 5,464 <div id='wrap' class=''>
+  preview=이 누리집은 대한민국 공식 전자정부 누리집입니다. 건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 알림정보 건강소식 • 이달의 건강정보 • 카드뉴스 • 건강정보 Q&A • 뉴스레터 알기쉬운 건강용어 건강교육 자료실 • 자료실 검색 • 자료 등록 • 이용안내 미디어 자료실 • 이미지 자료실 • 동영상 자료실 소개마당 소개마당 소개
+chars= 3,987 <div id='container' class=''>
+  preview=알림정보 건강소식 이달의 건강정보 카드뉴스 건강정보 Q&A 뉴스레터 알기쉬운 건강용어 건강교육 자료실 자료실 검색 자료 등록 이용안내 미디어 자료실 이미지 자료실 동영상 자료실 알림정보 건강소식 알기쉬운 건강용어 건강교육 자료실 미디어자료실 건강소식 이달의 건강정보 카드뉴스 건강정보 Q&A 뉴스레터 이달의 건강정보 이달의 건강정보 가 작게 보통 크게 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 2025-07 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요!
+chars= 3,888 <div id='' class='sub-content.main'>
+  preview=알림정보 건강소식 알기쉬운 건강용어 건강교육 자료실 미디어자료실 건강소식 이달의 건강정보 카드뉴스 건강정보 Q&A 뉴스레터 이달의 건강정보 이달의 건강정보 가 작게 보통 크게 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 2025-07 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 무더운 여름철, 뜨거운 햇볕 아래 활동하다 보면 우리 몸의 체온이 급격히 올라가면서 건강에 문제가 생길 수 있습니다. 이처럼 열에 장시간 노출될 경우 발생하는 질환을 '온열질환
+chars= 3,734 <div id='print-content' class=''>
+  preview=열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 2025-07 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 무더운 여름철, 뜨거운 햇볕 아래 활동하다 보면 우리 몸의 체온이 급격히 올라가면서 건강에 문제가 생길 수 있습니다. 이처럼 열에 장시간 노출될 경우 발생하는 질환을 '온열질환'이라고 합니다. 온열질환은 두통, 어지러움, 근육경련, 피로감, 의식 저하 등 다양한 증상을 일으킬 수 있으며, 심한 경우에는 생명을 위협할 수도 있어 각별한 주의와 예방이 
+chars=   619 <div id='footer' class=''>
+  preview=개인정보처리방침 개인정보이용안내 저작권정책 및 웹접근성 해외기관 유관기관 정부기관 해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양
+chars=   588 <div id='' class='footer-box'>
+  preview=해외기관 유관기관 정부기관 해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액
+chars=   475 <div id='layer2' class='pop-layer2'>
+  preview=로그인 건강정보 건강정보 - 건강문제 - 치료방법 - 검사방법 - 생활습관 관리 생애주기별 건강정보 - 청소년 건강정보 - 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 - 뇌졸중에 대해서 - 뇌졸중 이후의 삶 심혈관질환 - 심근경색에 대해서 - 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 건강소식 - 이달의 건강정보 - 카드뉴스 - 건강정보 Q&A - 뉴스레터 알기쉬운 건강용어 건강교육 자료실 - 
+chars=   471 <div id='' class='pop-conts'>
+  preview=건강정보 건강정보 - 건강문제 - 치료방법 - 검사방법 - 생활습관 관리 생애주기별 건강정보 - 청소년 건강정보 - 노인 건강정보 심뇌혈관질환정보 뇌혈관질환 - 뇌졸중에 대해서 - 뇌졸중 이후의 삶 심혈관질환 - 심근경색에 대해서 - 심폐소생술(CPR) 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 건강소식 - 이달의 건강정보 - 카드뉴스 - 건강정보 Q&A - 뉴스레터 알기쉬운 건강용어 건강교육 자료실 - 자료실 
+chars=   352 <div id='header' class='jbMenu'>
+  preview=건강정보 건강정보 건강정보 생애주기별 건강정보 심뇌혈관질환정보 약품/식품정보 장애/재활정보 희귀질환정보 암정보 응급상황정보 해외감염병정보 정신건강정보 건강위해정보 건강통계 만성질환건강통계 만성질환건강통계 의료기관정보 의료기관정보 검진기관 병원약국 권역심뇌혈관질환센터 권역응급의료센터 알림정보 알림정보 건강소식 • 이달의 건강정보 • 카드뉴스 • 건강정보 Q&A • 뉴스레터 알기쉬운 건강용어 건강교육 자료실 • 자료실 검색 • 자료 등록 • 이용안내 미디어 자료실 • 이미지 자료실 • 동영상 자료실 소개마당 소개마당 소개 이용안내 건강담기 OpenAPI 신청 공지사항 관
+chars=   318 <div id='' class='main-tab-site'>
+  preview=해외기관(새창열림) 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관(새창열림) 유관기관 국가암지식정보센터 의약품 안전나라 식품안전나라 장애인 건강 및 재활정보 한국건강증진개발원 국민건강보험공단 건강in 국립중앙의료원 중앙응급의료센터 건강보험심사평가원 임상진료지침 정보센터 보건복지데이터포털 통계청 국가통계포털 정부기관(새창열림) 정부기관 질병관리청 감염병포털 예방접종도우미 여행건강알림e 결핵제로 희귀질환 헬프라인 국민건강영양조사 지역사회건강조사 청소년행태온라인조사 국립장기조직혈액관리원 국립의과학지식센터

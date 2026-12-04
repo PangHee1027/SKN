@@ -1,0 +1,58 @@
+ACTIVE PARSER FILE: C:\Users\playdata2\work\SKN\팀프로젝트3_1\src\ingestion\parse.py
+SOURCE CONTAINS 1200: False
+  L106: """Extract the numbered contentsDiv sections used by KDCA health articles.
+  L109: screen-reader copies). Selecting the numbered contentsDiv sections avoids
+  L117: and _re.match(r"^contentsDiv\d+$", str(tag.get("id", "")))
+  L126: if _re.match(r"^contentsDiv\d+$", str(getattr(ancestor, "get", lambda *_: "")("id", ""))):
+  L157: "section": section_name[:200],
+  L182: "section": section_name[:200],
+  L218: # contentsDivN nodes contain the section heading and section body.
+
+==========================================================================================
+EXT-02_Airway_Obstruction.html
+DOM candidates:
+  #sub-content: tag=div, chars=2520, id='sub-content', class=['sub-content', 'main']
+    preview=건강담기 읽어주기 가 작게 보통 크게 등록일자 : 2023-05-30 업데이트 : 2026-05-21 조회 : 78106 정보신청 : 357 심폐소생술(이물질에 의한 기도폐쇄의 처치) 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보
+  #sub-content .data-content: tag=div, chars=2481, id=None, class=['data-content']
+    preview=등록일자 : 2023-05-30 업데이트 : 2026-05-21 조회 : 78106 정보신청 : 357 심폐소생술(이물질에 의한 기도폐쇄의 처치) 본 페이지에서 제공하는 내용은 참고사항일 뿐 게시물에 대한 법적책임은 없음을 밝혀드립니다. 자세한 내용은 전문가와 상담하시기 바랍니다. • 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성
+  #sub-content .data-content #print-content: tag=div, chars=2267, id='print-content', class=None
+    preview=• 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성인이나 1세 이상의 소아 환자를 발견하면 즉시 등 두드리기를 시행합니다. • 만약 등 두드리기를 5회 연속 시행한 후에도 효과가 없다면 5회의 복부 밀어내기를 시행합니다. • 1세 미만의 영아 환자라면 가슴 밀어내기를 시행합니다. • 이물질이 보이지 않을 때 손가락으로 입안의 이물을
+  #sub-content .data-content [id^='contentsDiv']: tag=div, chars=327, id='contentsDiv1', class=['contents-Div']
+    preview=요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성인이나 1세 이상의 소아 환자를 발견하면 즉시 등 두드리기를 시행합니다. • 만약 등 두드리기를 5회 연속 시행한 후에도 효과가 없다면 5회의 복부 밀어내기를 시행합니다. • 1세 미만의 영아 환자라면 가슴 밀어내기를 시행합니다. • 이물질이 보이지 않을 때 손가락으로 입안의 이물을 훑어내려 하는 시도는 적절하지 않습니다.
+  #sub-content #print-content: tag=div, chars=2267, id='print-content', class=None
+    preview=• 슈퍼클래스 : 치료 • 콘텐츠명 : 심폐소생술(이물질에 의한 기도폐쇄의 처치) 요약문 '이것만은 꼭 기억하세요' • 환자가 기침, 청색증, 말하거나 숨쉬기 힘든 증상을 보이거나, 자신의 목을 움켜잡는 징후를 보이면 심각한 상태의 기도폐쇄로 판단하고 즉시 처치해야 합니다. • 심각한 기도폐쇄의 징후를 보이며 효과적으로 기침을 하지 못하는 성인이나 1세 이상의 소아 환자를 발견하면 즉시 등 두드리기를 시행합니다. • 만약 등 두드리기를 5회 연속 시행한 후에도 효과가 없다면 5회의 복부 밀어내기를 시행합니다. • 1세 미만의 영아 환자라면 가슴 밀어내기를 시행합니다. • 이물질이 보이지 않을 때 손가락으로 입안의 이물을
+  numbered sections under data-content: 4
+    id=contentsDiv1 heading='요약문' chars=327
+    id=contentsDiv2 heading='개요' chars=349
+    id=contentsDiv3 heading='치료 방법' chars=1468
+    id=contentsDiv4 heading='참고문헌' chars=52
+
+ACTIVE PARSER OUTPUT:
+  parser_module=C:\Users\playdata2\work\SKN\팀프로젝트3_1\src\ingestion\parse.py
+  title=심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청
+  block_count=1 total_chars=1200
+  warnings=['HTML_LAYOUT: generic_html']
+  block[1] section='심폐소생술(이물질에 의한 기도폐쇄의 처치) | 국가건강정보포털 | 질병관리청' chars=1200 type='html_article'
+    preview=본문으로 바로가기 주메뉴 바로가기 필요한 건강정보 를 검색해보세요! 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관 국가암지식정보센
+
+==========================================================================================
+EXT-09_Heat_Illness.html
+DOM candidates:
+  #sub-content: tag=div, chars=19, id='sub-content', class=['title']
+    preview=이달의 건강정보 가 작게 보통 크게
+  #sub-content .board-contents: NOT FOUND
+  #sub-content .content: NOT FOUND
+  #sub-content li.content: NOT FOUND
+  #sub-content #print-content: NOT FOUND
+  .sub-content.main .content: tag=li, chars=3603, id='thtimtCntntsClInfo_711', class=['content']
+    preview=열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 무더운 여름철, 뜨거운 햇볕 아래 활동하다 보면 우리 몸의 체온이 급격히 올라가면서 건강에 문제가 생길 수 있습니다. 이처럼 열에 장시간 노출될 경우 발생하는 질환을 '온열질환'이라고 합니다. 온열질환은 두통, 어지러움, 근육경련, 피로감, 의식 저하 등 다양한 증상을 일으킬 수 있으며, 심한 경우에는 생명을 위협할 수도 있어 각별한 주의와 예방이 필요합니다. 이달의 건강정보에서는 뜨거운 여름철을 안전하게 보내기 위해 꼭 알아두어야 할 온열질환의 종류와 증상, 특히 주의가 필요한 사람들, 그리고 온열질환의 예방법과 응급 대처 방법에 대해 자세히 알려드립니다. 온열질환이
+  .sub-content.main #print-content: tag=div, chars=3734, id='print-content', class=None
+    preview=열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 2025-07 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 열사병부터 열탈진까지, 온열질환 이렇게 예방하세요! 무더운 여름철, 뜨거운 햇볕 아래 활동하다 보면 우리 몸의 체온이 급격히 올라가면서 건강에 문제가 생길 수 있습니다. 이처럼 열에 장시간 노출될 경우 발생하는 질환을 '온열질환'이라고 합니다. 온열질환은 두통, 어지러움, 근육경련, 피로감, 의식 저하 등 다양한 증상을 일으킬 수 있으며, 심한 경우에는 생명을 위협할 수도 있어 각별한 주의와 예방이 필요합니다. 이달의 건강정보에서는 뜨거운 여름철을 안전
+
+ACTIVE PARSER OUTPUT:
+  parser_module=C:\Users\playdata2\work\SKN\팀프로젝트3_1\src\ingestion\parse.py
+  title=이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청
+  block_count=1 total_chars=897
+  warnings=['HTML_LAYOUT: generic_html']
+  block[1] section='이달의 건강정보 - 상세내용 | 국가건강정보포털 | 질병관리청' chars=897 type='html_article'
+    preview=본문으로 바로가기 주메뉴 바로가기 필요한 건강정보 를 검색해보세요! 주제별 전체 건강문제 치료방법 검사방법 생활습관 관리 신체계통별 뇌신경 정신건강 눈 귀코목 구강 뼈근육 피부 내분비 호흡기 순환기 소화기 면역 비뇨기 생식기 성별 남 여 연령별 영유아 청소년 노인 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ 기타 해외기관 medlineplus 미국 질병예방통제센터 webmd 영국 NHS 호주 healthdirect 유관기관 국가암지식정보센
