@@ -1,12 +1,12 @@
 # ==========================================
-# 1. 환경변수 및 비밀정보 (절대 커밋 금지)
+# 1. 환경 변수 및 비밀키
 # ==========================================
 .env
 .env.*
 !.env.example
 
 # ==========================================
-# 2. Python / 가상환경 / 빌드 캐시
+# 2. Python / 가상환경 / 빌드 산출물
 # ==========================================
 __pycache__/
 *.py[cod]
@@ -17,37 +17,26 @@ build/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
-*.ipynb_checkpoints/
-
 .venv/
 venv/
 env/
-ENV/
-conda-meta/
 
 # ==========================================
-# 3. 모델 체크포인트 / 파인튜닝 산출물 / 로그
+# 3. 벡터 DB / 가공 데이터 / 대용량 파일
 # ==========================================
-models/
-!models/.gitkeep
+data/chroma_db/
+data/processed/
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+
+# ==========================================
+# 4. 로그 / 임시 파일 / OS·에디터 설정
+# ==========================================
 logs/
-!logs/.gitkeep
 *.log
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.onnx
-*.gguf
-
-# ==========================================
-# 4. 벡터 DB / 대용량 가공 데이터 / 임시 파일
-# ==========================================
-data/processed/vector_db/
-data/processed/*.faiss
-data/processed/*.sqlite*
-*.tmp
-*.temp
-*.bak
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+﻿candidate_id,source_chunk_id,source_segment,source_segment_count,source_pages,topic,candidate_question,review_flags,candidate_status,audience_review_status,clinical_review_status,usage_rights_review,training_eligible
+EXT01_QA_0001,EXT-01_0829_9314435465,1,1,509,chest_pain,성인에게 심근경색이 의심되는 가슴통증이 발생하면 어떻게 대응해야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0002,EXT-01_0830_fcbf2cdc37,1,1,510,chest_pain,성인에게 심근경색이 의심되는 가슴통증이 발생하면 어떻게 대응해야 하나요?,medication;medical_procedure,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0003,EXT-01_0831_851019786b,1,1,510,chest_pain,성인에게 심근경색이 의심되는 가슴통증이 발생하면 어떻게 대응해야 하나요?,medication;medical_procedure,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0004,EXT-01_0832_b6eddf92f7,1,1,511,stroke,성인에게 뇌졸중이 의심되는 증상이 나타나면 어떻게 대응해야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0005,EXT-01_0833_200ee0e8aa,1,1,512,stroke,성인에게 뇌졸중이 의심되는 증상이 나타나면 어떻게 대응해야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0006,EXT-01_0834_78d7fe666e,1,2,513,stroke,성인에게 뇌졸중이 의심되는 증상이 나타나면 어떻게 대응해야 하나요?,medical_procedure,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0007,EXT-01_0834_78d7fe666e,2,2,513,asthma,천식으로 호흡곤란을 겪는 사람을 발견하면 어떻게 도와야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0008,EXT-01_0835_d91b271b67,1,1,513,asthma,천식으로 호흡곤란을 겪는 사람을 발견하면 어떻게 도와야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0009,EXT-01_0836_d0452c5c7e,1,1,514,asthma,천식으로 호흡곤란을 겪는 사람을 발견하면 어떻게 도와야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0010,EXT-01_0837_e532c4e8ed,1,1,515,anaphylaxis,아나필락시스가 의심되는 사람을 발견하면 어떻게 대응해야 하나요?,medication;medical_procedure,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0011,EXT-01_0838_5a49843e5c,1,1,516,anaphylaxis,아나필락시스가 의심되는 사람을 발견하면 어떻게 대응해야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0012,EXT-01_0839_b537579fd1,1,2,517,anaphylaxis,아나필락시스가 의심되는 사람을 발견하면 어떻게 대응해야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0013,EXT-01_0839_b537579fd1,2,2,517,seizure,주변 사람이 경련 발작을 일으키면 어떻게 응급처치해야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0014,EXT-01_0840_50c4ce1070,1,1,518,seizure,주변 사람이 경련 발작을 일으키면 어떻게 응급처치해야 하나요?,medication,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0015,EXT-01_0841_7dfe987470,1,1,519,shock,쇼크가 의심되는 사람을 발견하면 어떻게 도와야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0016,EXT-01_0842_cb291d876f,1,2,520,shock,쇼크가 의심되는 사람을 발견하면 어떻게 도와야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0017,EXT-01_0842_cb291d876f,2,2,520,syncope,주변 사람이 실신했을 때 어떻게 대응해야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
+EXT01_QA_0018,EXT-01_0843_83501057d1,1,1,521,syncope,주변 사람이 실신했을 때 어떻게 대응해야 하나요?,,pending_manual_review,pending,not_reviewed,required_before_training,False
