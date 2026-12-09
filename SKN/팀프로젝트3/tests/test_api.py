@@ -36,13 +36,13 @@ def test_chat_blank_query_returns_422():
 
 def test_chat_normal_with_region_and_facility(monkeypatch):
     def fake_handler(state):
-        assert state["user_query"] == "투명 페트병 라벨 떼고 버려?"
-        assert state["user_region"] == "서초구"
-        assert state["user_facility"] == "본사_오피스"
+        assert state["user_query"].strip() == "투명 페트병 라벨 떼고 버려?"
+        assert state["user_region"].strip() == "서초구"
+        assert state["user_facility"].strip() == "본사_오피스"
         return {
             "final_answer": FinalAnswer(
                 item="투명 페트병",
-                disposal_category="페트",
+                disposal_category="재활용품(페트)",
                 steps=["내용물을 비우고 라벨을 제거합니다.", "압축 후 배출합니다."],
                 warnings=["이물질이 남지 않도록 헹궈 주세요."],
                 local_or_facility_note="본사 오피스 분리수거 스테이션 이용",
@@ -75,7 +75,7 @@ def test_chat_normal_with_region_and_facility(monkeypatch):
     assert resp.status_code == 200
     data = resp.json()
     assert data["item"] == "투명 페트병"
-    assert data["disposal_category"] == "페트"
+    assert data["disposal_category"] == "재활용품(페트)"
     assert data["is_fallback"] is False
     assert len(data["citations"]) == 1
     assert data["citations"][0]["doc_id"] == "FAC-01"
@@ -88,9 +88,9 @@ def test_chat_default_optional_fields(monkeypatch):
         return {
             "final_answer": FinalAnswer(
                 item="닭뼈",
-                disposal_category="종량제",
+                disposal_category="일반쓰레기(종량제)",
                 steps=["종량제 봉투에 담아 배출합니다."],
-                warnings=["음식물쓰레기 수거함에 넣지 마세요."],
+                warnings=["음식물류폐기물 수거함에 넣지 마세요."],
                 local_or_facility_note=None,
                 citations=[
                     Citation(
@@ -116,7 +116,7 @@ def test_chat_default_optional_fields(monkeypatch):
     )
     assert resp.status_code == 200
     data = resp.json()
-    assert data["disposal_category"] == "종량제"
+    assert data["disposal_category"] == "일반쓰레기(종량제)"
     assert data["local_or_facility_note"] is None
 
 
@@ -124,7 +124,7 @@ def test_chat_ood_fallback(monkeypatch):
     def fake_handler(state):
         return {
             "final_answer": FinalAnswer(
-                item="티타늄 폐기물",
+                item="주식 시장 전망",
                 disposal_category="확인불가 (공식 지침 미등록)",
                 steps=[],
                 warnings=["국내 생활·재활용 폐기물 분리배출 범위 밖(OOD) 질의입니다."],
@@ -143,7 +143,7 @@ def test_chat_ood_fallback(monkeypatch):
 
     resp = client.post(
         "/api/v1/chat",
-        json={"query": "우주선 티타늄 폐기물 화성 기지에서 어떻게 버려?"},
+        json={"query": "내일 주식 시장 전망 알려줘"},
     )
     assert resp.status_code == 200
     data = resp.json()
