@@ -21,6 +21,8 @@ FINAL_ANSWER_KEYS = {
     "is_fallback",
 }
 
+MAX_CONTEXT_CHARS_PER_DOC = 500
+
 JSON_SCHEMA_INSTRUCTION = (
     "\n\n반드시 아래 7개 키만 포함한 유효한 JSON 객체 하나만 출력하세요. "
     "마크다운 코드블록이나 [item] 같은 대괄호 태그 형식은 사용하지 마세요.\n"
@@ -143,13 +145,23 @@ def _normalize_to_final_answer(raw_dict: dict[str, Any], user_query: str) -> Fin
     return FinalAnswer.model_validate(cleaned)
 
 
+def _clip_content(content: str, max_chars: int = MAX_CONTEXT_CHARS_PER_DOC) -> str:
+    text = (content or "").strip()
+    if len(text) <= max_chars:
+        return text
+    return text[:max_chars].rstrip() + "..."
+
+
 async def generate_answer_node(state: AgentState) -> dict:
     prompts = load_prompts()
     chunks = state.get("retrieved_chunks", [])
     mcp_results = [r for r in state.get("mcp_results", []) if r.get("found") is not False]
 
     context_blocks = [
-        f"- doc_id: {c.doc_id} | title: {c.title} | source_type: {c.source_type} | region: {c.region}\n  내용: {c.content}"
+        (
+            f"- doc_id: {c.doc_id} | title: {c.title} | source_type: {c.source_type} | region: {c.region}\n"
+            f"  내용: {_clip_content(c.content)}"
+        )
         for c in chunks
     ]
     mcp_block = json.dumps(mcp_results, ensure_ascii=False) if mcp_results else "없음"
@@ -242,11 +254,14 @@ async def generate_answer_node(state: AgentState) -> dict:
 async def fallback_answer_node(state: AgentState) -> dict:
     parsed = state.get("parsed_query")
     item_name = parsed.item if parsed and getattr(parsed, "item", None) else "문의하신 대상"
-    reason = (
+    raw_reason = (
         state["evidence_check"].reason
         if state.get("evidence_check") and state["evidence_check"].reason
         else "등록된 지침에서 직접적인 배출 기준을 확인하지 못했습니다."
     )
+    reason = re.sub(r"^\s*OOD\s*[:\-–—]?\s*", "", raw_reason, flags=re.IGNORECASE).strip()
+    if not reason:
+        reason = "국내 생활·재활용 폐기물 분리배출 범위 밖의 질의로 판단됩니다."
 
     answer = FinalAnswer(
         item=item_name,

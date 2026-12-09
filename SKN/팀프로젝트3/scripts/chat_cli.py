@@ -1,20 +1,21 @@
 from __future__ import annotations
 
 import json
+import re
+import time
 import urllib.error
 import urllib.request
 
 API_URL = "http://127.0.0.1:8000/api/v1/chat"
 
 
-import re
-
 def _clean_step_text(step: str) -> str:
     # 문장 앞쪽에 붙은 "1) ", "1. ", "(1) " 등 번호 접두사를 반복 제거
     cleaned = re.sub(r"^\s*(?:\(?\d+\s*[.)]\s*)+", "", step or "").strip()
     return cleaned or (step or "").strip()
 
-def send_chat(query: str, region: str | None, facility: str | None) -> dict:
+
+def send_chat(query: str, region: str | None, facility: str | None) -> tuple[dict, float]:
     payload: dict[str, object] = {"query": query}
     if region:
         payload["region"] = region
@@ -28,14 +29,24 @@ def send_chat(query: str, region: str | None, facility: str | None) -> dict:
         headers={"Content-Type": "application/json; charset=utf-8"},
         method="POST",
     )
+    start_time = time.perf_counter()
     with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        body = json.loads(resp.read().decode("utf-8"))
+    elapsed_sec = time.perf_counter() - start_time
+    return body, elapsed_sec
 
 
-def print_answer(ans: dict, region: str | None = None) -> None:
+def print_answer(
+    ans: dict,
+    region: str | None = None,
+    elapsed_sec: float | None = None,
+) -> None:
     print(
         f"\n[품목] {ans.get('item')} | [분류] {ans.get('disposal_category')} | [폴백] {ans.get('is_fallback')}"
     )
+    if elapsed_sec is not None:
+        print(f"[응답 시간] {elapsed_sec:.2f}초")
+
     steps = ans.get("steps") or []
     if steps:
         print("[배출 방법]")
@@ -100,8 +111,8 @@ def main() -> None:
             continue
 
         try:
-            ans = send_chat(user_input, region, facility)
-            print_answer(ans, region=region)
+            ans, elapsed_sec = send_chat(user_input, region, facility)
+            print_answer(ans, region=region, elapsed_sec=elapsed_sec)
         except urllib.error.HTTPError as e:
             body = e.read().decode("utf-8", errors="replace")
             print(f"[HTTP {e.code}] {body}")

@@ -11,11 +11,11 @@ class Settings(BaseSettings):
     openai_api_key: str = ""
     base_llm_model: str = "gpt-5-nano"
     finetuned_parser_model: str = "gpt-5-nano"
-    finetuned_generator_model: str = "gpt-5-nano"
+    finetuned_generator_model: str = "gpt-4o-mini"
     embedding_model: str = "text-embedding-3-small"
 
-    chroma_persist_dir: str = "./data/chroma_db"
-    chroma_collection_name: str = "recycling_rag"
+    chroma_persist_dir: str = "./data/chroma_db_v2"
+    chroma_collection_name: str = "waste_rules_v2"
 
     mcp_server_script: str = "./mcp_server/server.py"
     mcp_server_transport: str = "stdio"

@@ -7,12 +7,28 @@ from src.graph.state import AgentState
 from src.schemas.retrieval import EvidenceCheckResult
 from src.utils.llm_factory import get_async_openai_client, load_prompts
 
-OUT_OF_DOMAIN_TOKENS = ("우주선", "화성", "달기지", "방사성", "핵폐기물", "전투기")
+OUT_OF_DOMAIN_TOKENS = (
+    "우주선",
+    "화성",
+    "달기지",
+    "방사성",
+    "핵폐기물",
+    "전투기",
+    "파이썬",
+    "python",
+    "딕셔너리",
+    "코드",
+    "알고리즘",
+    "함수",
+    "에러",
+    "버그",
+    "git",
+)
 
 
 def _looks_obviously_ood(query: str) -> bool:
-    normalized = re.sub(r"\s+", "", query)
-    return any(tok in normalized for tok in OUT_OF_DOMAIN_TOKENS)
+    normalized = re.sub(r"\s+", "", query).lower()
+    return any(tok.lower() in normalized for tok in OUT_OF_DOMAIN_TOKENS)
 
 
 async def evidence_guard_node(state: AgentState) -> dict:
@@ -22,7 +38,7 @@ async def evidence_guard_node(state: AgentState) -> dict:
     item_hint = parsed.item if parsed and getattr(parsed, "item", None) else state["user_query"]
 
     min_score = getattr(settings, "min_relevance_score", 0.30)
-    fast_pass_score = getattr(settings, "fast_guard_pass_score", 0.70)
+    fast_pass_score = getattr(settings, "fast_guard_pass_score", 0.60)
 
     if _looks_obviously_ood(state["user_query"]):
         return {
@@ -44,7 +60,6 @@ async def evidence_guard_node(state: AgentState) -> dict:
             ),
         }
 
-    # 유사도가 충분히 높고 근거 문서가 존재하면 추가 LLM 가드 호출 생략
     if bool(getattr(settings, "use_fast_guard", True)) and chunks[0].score >= fast_pass_score:
         return {
             "evidence_check": EvidenceCheckResult(
@@ -57,7 +72,7 @@ async def evidence_guard_node(state: AgentState) -> dict:
     client = get_async_openai_client()
     prompts = load_prompts()
     context_text = "\n\n".join(
-        [f"[{c.doc_id}] ({c.source_type}, region={c.region}) {c.content}" for c in chunks]
+        [f"[{c.doc_id}] ({c.source_type}, region={c.region}) {c.content[:250]}" for c in chunks]
     )
 
     completion = await client.beta.chat.completions.parse(
