@@ -22,6 +22,7 @@ async def evidence_guard_node(state: AgentState) -> dict:
     item_hint = parsed.item if parsed and getattr(parsed, "item", None) else state["user_query"]
 
     min_score = getattr(settings, "min_relevance_score", 0.30)
+    fast_pass_score = getattr(settings, "fast_guard_pass_score", 0.70)
 
     if _looks_obviously_ood(state["user_query"]):
         return {
@@ -41,6 +42,16 @@ async def evidence_guard_node(state: AgentState) -> dict:
                 reason=f"최고 검색 유사도({chunks[0].score if chunks else 0.0:.4f})가 기준치({min_score}) 미만입니다.",
                 refined_query=item_hint,
             ),
+        }
+
+    # 유사도가 충분히 높고 근거 문서가 존재하면 추가 LLM 가드 호출 생략
+    if bool(getattr(settings, "use_fast_guard", True)) and chunks[0].score >= fast_pass_score:
+        return {
+            "evidence_check": EvidenceCheckResult(
+                is_sufficient=True,
+                reason="검색 유사도가 충분하여 근거가 확보된 것으로 판정했습니다.",
+                refined_query=None,
+            )
         }
 
     client = get_async_openai_client()

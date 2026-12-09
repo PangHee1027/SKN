@@ -91,19 +91,16 @@ def _fetch_region_candidates(
 
 
 def _fetch_national_guide_candidates(
-    collection: Any, query_text: str, limit: int = 3
+    collection: Any, query_embedding: list[float], limit: int = 3
 ) -> list[tuple[str, dict[str, Any], float]]:
-    """품목 분류·처리 기준 확인을 위해 환경부 공통 가이드 문서를 함께 조회합니다."""
-    guide_query = f"환경부 분리배출 가이드라인 품목 분류 음식물쓰레기 일반쓰레기 {query_text}".strip()
-    guide_embedding = embed_query_text(guide_query)
-
+    """기존 query_embedding을 재사용해 품목 분류·처리 기준용 환경부 공통 가이드 문서를 함께 조회합니다."""
     for where_filter in (
         {"source_type": "external_guide"},
         {"region": "전국"},
     ):
         try:
             res = collection.query(
-                query_embeddings=[guide_embedding],
+                query_embeddings=[query_embedding],
                 n_results=limit,
                 where=where_filter,
                 include=["documents", "metadatas", "distances"],
@@ -169,9 +166,9 @@ def retrieve_guidelines(
             seen_doc_ids.add(doc_id)
         candidate_pool.append((doc, meta, base_sim))
 
-    # 품목 분류/공통 처리 기준 보강을 위해 환경부 공통 가이드 후보 확보
+    # 품목 분류/공통 처리 기준 보강을 위해 기존 임베딩으로 환경부 공통 가이드 후보 확보
     for doc, meta, guide_sim in _fetch_national_guide_candidates(
-        collection, query_text, limit=3
+        collection, query_embedding, limit=3
     ):
         doc_id = str(meta.get("doc_id", ""))
         if doc_id and doc_id in seen_doc_ids:
