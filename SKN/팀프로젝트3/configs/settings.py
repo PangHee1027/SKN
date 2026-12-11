@@ -9,16 +9,21 @@ class Settings(BaseSettings):
     )
 
     openai_api_key: str = ""
-    base_llm_model: str = "gpt-5-nano"
-    finetuned_parser_model: str = "gpt-5-nano"
-    finetuned_generator_model: str = "gpt-4o-mini"
+    base_llm_model: str = "gpt-6-luna"
+    finetuned_parser_model: str = "gpt-6-luna"
+    finetuned_generator_model: str = "gpt-6-luna"
+    vision_model: str = "gpt-6-luna"
+    llm_reasoning_effort: str | None = "none"
     embedding_model: str = "text-embedding-3-small"
+    recycle_team_data_dir: str | None = None
+    api_base_url: str | None = None
 
     chroma_persist_dir: str = "./data/chroma_db_v2"
     chroma_collection_name: str = "waste_rules_v2"
 
     mcp_server_script: str = "./mcp_server/server.py"
     mcp_server_transport: str = "stdio"
+    mcp_use_inprocess: bool = True
 
     top_k_docs: int = 5
     min_relevance_score: float = 0.20
@@ -27,6 +32,7 @@ class Settings(BaseSettings):
 
     app_env: str = "development"
     log_level: str = "INFO"
+    cors_allow_origins: list[str] = ["*"]
 
     use_local_lora: bool = False
     local_lora_adapter_path: str = "models/disposal-qwen-lora-adapter"

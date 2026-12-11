@@ -11,6 +11,9 @@ class AgentState(TypedDict, total=False):
     user_query: str
     user_region: str
     user_facility: str
+    custom_space_name: str
+    custom_rules: list[str]
+    restrict_retrieval_region: bool
     search_query: str
     parsed_query: ParsedQuery
     retrieved_chunks: list[RetrievedChunk]
