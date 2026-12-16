@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>벽돌깨기</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:16px;background:radial-gradient(circle at top,#26305b,#080d20 65%,#03050e);color:#f4f7ff;font-family:system-ui,sans-serif;display:flex;justify-content:center;align-items:center}.wrap{width:min(100%,520px)}header{text-align:center;margin-bottom:12px}h1{margin:0;color:#ffe18a;font-size:clamp(28px,6vw,38px);letter-spacing:3px;text-shadow:0 0 16px #ff9d43}.sub{font-size:12px;color:#b3c0e8}.hud{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:9px}.stat{background:#151e3d;border:1px solid #465783;border-radius:10px;padding:8px;text-align:center}.stat small{display:block;color:#adbadf;font-size:11px}.stat b{font-size:19px}.frame{position:relative;border:2px solid #5c72a9;border-radius:13px;overflow:hidden;background:#070b1c;box-shadow:0 0 24px #db9d3d33}canvas{display:block;width:100%;height:auto;touch-action:none}.overlay{position:absolute;inset:0;background:#060a1be0;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px}.overlay.hide{display:none}.dialog{max-width:340px}.dialog h2{color:#ffe18a;font-size:27px;margin:0 0 8px}.dialog p{font-size:13px;color:#d0d9f5;line-height:1.7;margin:8px 0 18px}button{border:1px solid #ffe18a;background:linear-gradient(#f2b94d,#bb6b25);color:#261302;border-radius:10px;padding:12px 25px;font-weight:800;font-size:15px;cursor:pointer}.help{text-align:center;color:#a5b4dd;font-size:12px;line-height:1.6;margin:11px 0}
+</style></head><body><div class="wrap"><header><h1>BRICK BREAKER</h1><div class="sub">CLASSIC ARCADE · 공으로 모든 벽돌을 부수세요</div></header>
+<div class="hud"><div class="stat"><small>SCORE</small><b id="score">0</b></div><div class="stat"><small>BEST</small><b id="best">0</b></div><div class="stat"><small>LIVES</small><b id="lives">3</b></div></div>
+<div class="frame"><canvas id="game" width="440" height="660"></canvas><div class="overlay" id="overlay"><div class="dialog"><h2 id="ot">벽돌깨기</h2><p id="om">패들을 움직여 공을 튕기고 모든 벽돌을 부수세요!<br>마우스·터치 또는 ← → 키로 패들을 움직일 수 있습니다.</p><button id="start">게임 시작</button></div></div></div>
+<p class="help">PC: 마우스 이동 또는 ← → · Space로 공 발사<br>모바일: 화면을 좌우로 드래그 · 화면을 탭해 공 발사</p></div>
+<script>
+(()=>{
+const c=document.querySelector('#game'),x=c.getContext('2d'),W=440,H=660,$=id=>document.getElementById(id);
+let score=0,best=+(localStorage.getItem('classicBrickBest')||0),lives=3,active=false,over=false,keys={},paddle,ball,bricks,particles,launched=false,last=0,raf=0;
+$('best').textContent=best;
+const palette=['#ff6d8e','#ffae62','#ffe16d','#75e5a0','#62d9ff','#a58cff'];
+function reset(){score=0;lives=3;particles=[];paddle={x:W/2-48,y:H-45,w:96,h:12,speed:390};ball={x:W/2,y:H-62,vx:190,vy:-260,r:7};launched=false;keys={};bricks=[];let rows=6,cols=8,gap=5,bw=(W-28-gap*7)/8;for(let r=0;r<rows;r++)for(let col=0;col<cols;col++)bricks.push({x:14+col*(bw+gap),y:65+r*31,w:bw,h:23,hp:r<2?2:1,color:palette[r%palette.length]});hud()}
+function hud(){$('score').textContent=score;$('best').textContent=best;$('lives').textContent=lives}
+function show(t,m,b){$('ot').textContent=t;$('om').innerHTML=m;$('start').textContent=b||'다시 시작';$('overlay').classList.remove('hide')}
+function begin(){reset();active=true;over=false;$('overlay').classList.add('hide');last=performance.now();requestAnimationFrame(loop)}
+function add(n){score+=n;if(score>best){best=score;localStorage.setItem('classicBrickBest',best)}hud()}
+function burst(px,py,col){for(let i=0;i<6;i++){let a=Math.random()*6.28,v=40+Math.random()*100;particles.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,t:.35,color:col})}}
+function lose(){lives--;hud();if(lives<=0){active=false;show('GAME OVER',`최종 점수: <b>${score}</b><br>다시 도전해 보세요!`,'다시 도전')}else{launched=false;ball={x:paddle.x+paddle.w/2,y:paddle.y-9,vx:190,vy:-260,r:7}}}
+function update(dt){
+if(!active)return;
+if(keys.ArrowLeft||keys.a||keys.A)paddle.x-=paddle.speed*dt;if(keys.ArrowRight||keys.d||keys.D)paddle.x+=paddle.speed*dt;paddle.x=Math.max(0,Math.min(W-paddle.w,paddle.x));
+if(!launched){ball.x=paddle.x+paddle.w/2;ball.y=paddle.y-9}
+else{
+ball.x+=ball.vx*dt;ball.y+=ball.vy*dt;
+if(ball.x<ball.r){ball.x=ball.r;ball.vx=Math.abs(ball.vx)}if(ball.x>W-ball.r){ball.x=W-ball.r;ball.vx=-Math.abs(ball.vx)}if(ball.y<ball.r){ball.y=ball.r;ball.vy=Math.abs(ball.vy)}
+if(ball.vy>0&&ball.y+ball.r>=paddle.y&&ball.y-ball.r<=paddle.y+paddle.h&&ball.x>=paddle.x&&ball.x<=paddle.x+paddle.w){let hit=(ball.x-(paddle.x+paddle.w/2))/(paddle.w/2);ball.vx=hit*330;ball.vy=-Math.max(230,Math.sqrt(190*190+260*260));ball.y=paddle.y-ball.r-1}
+for(let i=bricks.length-1;i>=0;i--){let b=bricks[i],cx=Math.max(b.x,Math.min(ball.x,b.x+b.w)),cy=Math.max(b.y,Math.min(ball.y,b.y+b.h));if((ball.x-cx)**2+(ball.y-cy)**2<ball.r*ball.r){let dx=ball.x-cx,dy=ball.y-cy;if(Math.abs(dx)>Math.abs(dy))ball.vx*=-1;else ball.vy*=-1;b.hp--;burst(ball.x,ball.y,b.color);if(b.hp<=0){bricks.splice(i,1);add(10)}else add(2);break}}
+if(ball.y>H+20)lose();
+if(bricks.length===0){active=false;show('STAGE CLEAR',`축하합니다! 모든 벽돌을 부쉈어요.<br>최종 점수: <b>${score}</b>`,'다시 플레이')}
+}
+particles.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.t-=dt});particles=particles.filter(p=>p.t>0)
+}
+function draw(){x.clearRect(0,0,W,H);let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#111b3d');g.addColorStop(1,'#050817');x.fillStyle=g;x.fillRect(0,0,W,H);
+for(let i=0;i<40;i++){x.fillStyle='#ffffff20';x.fillRect((i*79)%W,(i*131)%H,2,2)}
+bricks.forEach(b=>{x.shadowColor=b.color;x.shadowBlur=10;x.fillStyle=b.color;x.beginPath();x.roundRect(b.x,b.y,b.w,b.h,5);x.fill();x.shadowBlur=0;if(b.hp>1){x.fillStyle='#fff';x.fillRect(b.x+5,b.y+4,b.w-10,2)}});
+x.shadowColor='#ffe18a';x.shadowBlur=15;x.fillStyle='#ffe18a';x.beginPath();x.roundRect(paddle.x,paddle.y,paddle.w,paddle.h,7);x.fill();x.shadowBlur=0;
+x.shadowColor='#8ffaff';x.shadowBlur=18;x.fillStyle='#efffff';x.beginPath();x.arc(ball.x,ball.y,ball.r,0,7);x.fill();x.shadowBlur=0;
+particles.forEach(p=>{x.globalAlpha=Math.max(0,p.t/.35);x.fillStyle=p.color;x.fillRect(p.x,p.y,3,3)});x.globalAlpha=1;
+if(!launched&&active){x.fillStyle='#ffffff99';x.font='13px system-ui';x.textAlign='center';x.fillText('SPACE 또는 탭하여 시작',W/2,H-12)}}
+function loop(t){if(!active)return;let dt=Math.min((t-last)/1000,.03);last=t;update(dt);draw();if(active)raf=requestAnimationFrame(loop)}
+function pointer(e){let r=c.getBoundingClientRect(),px=(e.clientX-r.left)*W/r.width;paddle.x=Math.max(0,Math.min(W-paddle.w,px-paddle.w/2))}
+c.addEventListener('pointermove',e=>{if(active)pointer(e)});c.addEventListener('pointerdown',e=>{if(!active)return;pointer(e);if(!launched){launched=true;ball.vx=(Math.random()-.5)*100;ball.vy=-320;last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}});
+window.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();keys[e.key]=true;if(e.code==='Space'&&active&&!launched){launched=true;ball.vy=-320;last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}});
+window.addEventListener('keyup',e=>keys[e.key]=false);
+$('start').onclick=begin;reset();active=false;draw();
+})();
+</script></body></html>

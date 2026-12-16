@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>갤러그 - 우주 슈팅</title>
+<style>
+:root{color-scheme:dark;--bg:#080b1d;--panel:#111936;--cyan:#63f3ff;--pink:#ff5dba;--yellow:#ffe66d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 10%,#1a2856 0,#0b1028 45%,#050713 100%);font-family:system-ui,-apple-system,"맑은 고딕",sans-serif;color:#eef4ff;display:flex;justify-content:center;align-items:center;padding:18px}
+.wrap{width:min(100%,620px)}
+header{text-align:center;margin-bottom:12px}
+h1{margin:0;font-size:clamp(28px,6vw,42px);letter-spacing:5px;color:var(--cyan);text-shadow:0 0 12px #27d9ff,0 0 28px #1674ff}
+.sub{color:#a8b7df;font-size:13px;margin-top:4px}
+.hud{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.stat{background:#101a37;border:1px solid #293d70;border-radius:10px;padding:8px;text-align:center;box-shadow:inset 0 0 14px #172b53}
+.stat small{display:block;color:#9eb2df;font-size:11px}.stat strong{font-size:19px;color:#fff}
+.gamebox{position:relative;border:2px solid #4267a8;border-radius:14px;overflow:hidden;box-shadow:0 0 24px #1c6fc966, inset 0 0 20px #17376a;background:#050817}
+canvas{display:block;width:100%;height:auto;touch-action:none}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;background:#050817d9;padding:22px}
+.overlay.hidden{display:none}
+.dialog{max-width:360px}
+.dialog h2{color:var(--yellow);font-size:27px;margin:0 0 8px;text-shadow:0 0 12px #ffb52b}
+.dialog p{color:#c4d0ee;line-height:1.65;font-size:14px;margin:8px 0 18px}
+button{border:1px solid #4a8bcb;background:linear-gradient(180deg,#2266a8,#143b78);color:white;border-radius:10px;padding:11px 18px;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 4px 0 #0a204b;transition:transform .08s,filter .15s}
+button:hover{filter:brightness(1.2)}button:active{transform:translateY(3px);box-shadow:0 1px 0 #0a204b}
+.primary{background:linear-gradient(180deg,#18a8b9,#12628e);border-color:#67f2ff;color:#031323;font-size:16px;padding:12px 28px}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.move-controls{display:flex;gap:8px}
+.control-btn{width:62px;height:54px;font-size:22px;padding:0;touch-action:none;user-select:none}
+.fire-btn{height:54px;min-width:104px;background:linear-gradient(180deg,#b63283,#70245e);border-color:#ff8ad4;touch-action:none;user-select:none}
+.help{color:#9baed8;font-size:12px;text-align:center;margin:12px 0 0;line-height:1.6}
+@media(max-width:420px){body{padding:10px}.hud{gap:5px}.stat{padding:6px 3px}.stat strong{font-size:16px}.control-btn{width:56px}.fire-btn{min-width:88px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>GALAGA</h1><div class="sub">CLASSIC SPACE SHOOTER · 우주를 지켜라!</div></header>
+<div class="hud">
+  <div class="stat"><small>SCORE</small><strong id="score">000000</strong></div>
+  <div class="stat"><small>BEST</small><strong id="best">000000</strong></div>
+  <div class="stat"><small>STAGE</small><strong id="stage">1</strong></div>
+  <div class="stat"><small>LIVES</small><strong id="lives">3</strong></div>
+</div>
+<div class="gamebox">
+<canvas id="game" width="480" height="640" aria-label="갤러그 게임 화면"></canvas>
+<div class="overlay" id="overlay">
+  <div class="dialog">
+    <h2 id="overlayTitle">READY?</h2>
+    <p id="overlayText">적 우주선을 격추하고 최고 점수에 도전하세요!<br>방향키 또는 A/D로 이동, Space로 발사합니다.</p>
+    <button class="primary" id="startBtn">게임 시작</button>
+  </div>
+</div>
+</div>
+<div class="controls">
+  <div class="move-controls">
+    <button class="control-btn" id="leftBtn" aria-label="왼쪽">◀</button>
+    <button class="control-btn" id="rightBtn" aria-label="오른쪽">▶</button>
+  </div>
+  <button class="fire-btn" id="fireBtn">FIRE ✦</button>
+</div>
+<p class="help">PC: ← → 또는 A / D 이동 · Space 발사 · P 일시정지<br>모바일: 버튼을 누른 채 이동 및 발사</p>
+</div>
+<script>
+(()=>{
+const canvas=document.getElementById('game'),ctx=canvas.getContext('2d');
+const W=canvas.width,H=canvas.height;
+const $=id=>document.getElementById(id);
+let state='ready',score=0,best=Number(localStorage.getItem('galagaBest')||0),stage=1,lives=3;
+let player,bullets,enemies,enemyShots,particles,keys={},last=0,spawnTimer=0,shootTimer=0,formationDir=1,formationOffset=0,stageBanner=0;
+$('best').textContent=String(best).padStart(6,'0');
+const stars=Array.from({length:90},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.3,s:Math.random()*28+12,a:Math.random()*.7+.2}));
+function reset(){
+ score=0;stage=1;lives=3;bullets=[];enemyShots=[];particles=[];keys={};formationOffset=0;formationDir=1;spawnTimer=0;shootTimer=0;
+ player={x:W/2,y:H-58,w:34,h:30,speed:285,inv:1.8};
+ makeFormation();updateHud();stageBanner=1.5;
+}
+function makeFormation(){
+ enemies=[];
+ const rows=Math.min(3+Math.floor((stage-1)/2),5),cols=8;
+ for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+  enemies.push({x:58+c*52,y:70+r*42,baseX:58+c*52,baseY:70+r*42,w:27,h:24,hp:r===0?2:1,row:r,phase:Math.random()*6.28,alive:true});
+ }
+}
+function updateHud(){
+ $('score').textContent=String(score).padStart(6,'0');$('best').textContent=String(best).padStart(6,'0');
+ $('stage').textContent=stage;$('lives').textContent=lives;
+}
+function showOverlay(title,text,button='다시 시작'){
+ $('overlayTitle').textContent=title;$('overlayText').innerHTML=text;$('startBtn').textContent=button;$('overlay').classList.remove('hidden');
+}
+function hideOverlay(){$('overlay').classList.add('hidden')}
+function start(){reset();state='playing';hideOverlay();last=performance.now();requestAnimationFrame(loop)}
+function endGame(){state='over';showOverlay('GAME OVER',`최종 점수: <b>${score.toLocaleString()}</b><br>다시 도전해서 기록을 갱신해 보세요!`,'다시 도전')}
+function pause(){if(state==='playing'){state='paused';showOverlay('PAUSED','잠시 쉬어가세요. 준비되면 계속 플레이할 수 있습니다.','계속하기')}else if(state==='paused'){state='playing';hideOverlay();last=performance.now();requestAnimationFrame(loop)}}
+function addScore(n){score+=n;if(score>best){best=score;localStorage.setItem('galagaBest',best)}updateHud()}
+function burst(x,y,color,n=8){for(let i=0;i<n;i++){let a=Math.random()*Math.PI*2,v=Math.random()*115+25;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:.35+Math.random()*.45,max:.8,color,r:Math.random()*3+1})}}
+function fire(){if(state!=='playing'||shootTimer>0)return;bullets.push({x:player.x,y:player.y-20,vy:-490});shootTimer=.19}
+function loseLife(){lives--;updateHud();player.inv=1.8;burst(player.x,player.y,'#6df5ff',18);if(lives<=0)endGame()}
+function update(dt){
+ for(const s of stars){s.y+=s.s*dt;if(s.y>H){s.y=0;s.x=Math.random()*W}}
+ if(state!=='playing')return;
+ if(keys.ArrowLeft||keys.a||keys.A)player.x-=player.speed*dt;
+ if(keys.ArrowRight||keys.d||keys.D)player.x+=player.speed*dt;
+ player.x=Math.max(22,Math.min(W-22,player.x));
+ player.inv=Math.max(0,player.inv-dt);shootTimer-=dt;
+ if(keys.Space||keys[' '])fire();
+ for(const b of bullets)b.y+=b.vy*dt;bullets=bullets.filter(b=>b.y>-10);
+ formationOffset+=formationDir*(25+stage*4)*dt;
+ if(formationOffset>24||formationOffset< -24)formationDir*=-1;
+ for(const e of enemies){
+  e.x=e.baseX+formationOffset+Math.sin(performance.now()/650+e.phase)*5;
+  e.y=e.baseY+Math.sin(performance.now()/500+e.phase)*3;
+  if(Math.random()<dt*(.055+stage*.012)){enemyShots.push({x:e.x,y:e.y+12,vy:155+stage*12})}
+ }
+ for(const b of enemyShots)b.y+=b.vy*dt;enemyShots=enemyShots.filter(b=>b.y<H+10);
+ for(let i=bullets.length-1;i>=0;i--){
+  const b=bullets[i];let hit=false;
+  for(const e of enemies){if(e.alive&&Math.abs(b.x-e.x)<e.w*.55&&Math.abs(b.y-e.y)<e.h*.65){e.hp--;hit=true;burst(b.x,b.y,'#ffe66d',3);if(e.hp<=0){e.alive=false;addScore(e.row===0?160: e.row===1?100:60);burst(e.x,e.y,e.row===0?'#ff6bce':'#6fffe0',12)}break}}
+  if(hit)bullets.splice(i,1);
+ }
+ if(player.inv<=0){
+  for(let i=enemyShots.length-1;i>=0;i--){let b=enemyShots[i];if(Math.abs(b.x-player.x)<17&&Math.abs(b.y-player.y)<15){enemyShots.splice(i,1);loseLife();break}}
+  for(const e of enemies){if(e.alive&&Math.abs(e.x-player.x)<25&&Math.abs(e.y-player.y)<25){e.alive=false;loseLife();break}}
+ }
+ enemies=enemies.filter(e=>e.alive);
+ if(enemies.length===0){stage++;makeFormation();enemyShots=[];stageBanner=1.8;updateHud()}
+ for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.985;p.vy*=.985;p.life-=dt}
+ particles=particles.filter(p=>p.life>0);
+}
+function drawShip(x,y,color,scale=1){
+ ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);
+ ctx.fillStyle=color;ctx.shadowColor=color;ctx.shadowBlur=12;
+ ctx.beginPath();ctx.moveTo(0,-17);ctx.lineTo(7,-5);ctx.lineTo(17,8);ctx.lineTo(8,6);ctx.lineTo(0,12);ctx.lineTo(-8,6);ctx.lineTo(-17,8);ctx.lineTo(-7,-5);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#e8ffff';ctx.beginPath();ctx.ellipse(0,-4,3.5,7,0,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#ffb84d';ctx.beginPath();ctx.moveTo(-5,9);ctx.lineTo(0,18+Math.random()*5);ctx.lineTo(5,9);ctx.fill();ctx.restore();
+}
+function drawEnemy(e){
+ const colors=['#ff5db8','#ffc857','#62e9ff','#a98bff','#ff806e'];let c=colors[e.row%colors.length];
+ ctx.save();ctx.translate(e.x,e.y);ctx.fillStyle=c;ctx.shadowColor=c;ctx.shadowBlur=10;
+ ctx.beginPath();ctx.moveTo(0,14);ctx.lineTo(-5,5);ctx.lineTo(-17,1);ctx.lineTo(-12,-5);ctx.lineTo(-5,-3);ctx.lineTo(0,-13);ctx.lineTo(5,-3);ctx.lineTo(12,-5);ctx.lineTo(17,1);ctx.lineTo(5,5);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#fff';ctx.fillRect(-8,0,4,3);ctx.fillRect(4,0,4,3);
+ if(e.hp>1){ctx.strokeStyle='#fff4a8';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(0,0,18,0,Math.PI*2);ctx.stroke()}ctx.restore();
+}
+function draw(){
+ ctx.clearRect(0,0,W,H);
+ const grad=ctx.createLinearGradient(0,0,0,H);grad.addColorStop(0,'#070d25');grad.addColorStop(1,'#030611');ctx.fillStyle=grad;ctx.fillRect(0,0,W,H);
+ for(const s of stars){ctx.globalAlpha=s.a;ctx.fillStyle='#c9e8ff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
+ // distant nebula accents
+ ctx.globalAlpha=.09;ctx.fillStyle='#375cff';ctx.beginPath();ctx.ellipse(90,220,90,180,-.4,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;
+ for(const e of enemies)drawEnemy(e);
+ ctx.shadowColor='#6df5ff';ctx.shadowBlur=12;ctx.fillStyle='#a8fbff';
+ for(const b of bullets){ctx.fillRect(b.x-2,b.y-9,4,15)}ctx.shadowBlur=0;
+ ctx.fillStyle='#ff7b67';ctx.shadowColor='#ff3b6b';ctx.shadowBlur=10;
+ for(const b of enemyShots){ctx.beginPath();ctx.ellipse(b.x,b.y,3,7,0,0,Math.PI*2);ctx.fill()}ctx.shadowBlur=0;
+ if(player&&state!=='over'&&!(player.inv>0&&Math.floor(performance.now()/90)%2===0))drawShip(player.x,player.y,'#5df2ff',1);
+ for(const p of particles){ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;
+ if(stageBanner>0&&state==='playing'){ctx.globalAlpha=Math.min(1,stageBanner*2);ctx.textAlign='center';ctx.font='bold 27px system-ui';ctx.fillStyle='#ffe66d';ctx.shadowColor='#ffb52b';ctx.shadowBlur=15;ctx.fillText('STAGE '+stage,W/2,H/2);ctx.shadowBlur=0;ctx.globalAlpha=1;stageBanner-=1/60}
+}
+function loop(t){if(state!=='playing')return;let dt=Math.min((t-last)/1000,.033);last=t;update(dt);draw();if(state==='playing')requestAnimationFrame(loop)}
+function setKey(k,v){keys[k]=v}
+window.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' ','Space'].includes(e.key))e.preventDefault();if(e.key==='p'||e.key==='P'){pause();return}if(e.key==='Enter'&&(state==='ready'||state==='over')){start();return}setKey(e.key,true)});
+window.addEventListener('keyup',e=>setKey(e.key,false));
+window.addEventListener('blur',()=>{keys={};if(state==='playing')pause()});
+function bindHold(id,key){const el=$(id);el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);setKey(key,true)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>el.addEventListener(ev,()=>setKey(key,false)))}
+bindHold('leftBtn','ArrowLeft');bindHold('rightBtn','ArrowRight');bindHold('fireBtn','Space');
+$('startBtn').addEventListener('click',()=>{if(state==='paused')pause();else start()});
+reset();state='ready';draw();
+})();
+</script>
+</body>
+</html>

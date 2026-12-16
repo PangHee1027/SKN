@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>탄막 슈팅 - DANMAKU</title>
+<style>
+:root{color-scheme:dark;--cyan:#75f5ff;--pink:#ff6acb;--gold:#ffe18a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:16px;background:radial-gradient(ellipse at top,#202052,#090b20 58%,#03040d);color:#eef2ff;font-family:system-ui,-apple-system,"맑은 고딕",sans-serif;display:flex;justify-content:center;align-items:center}
+.wrap{width:min(100%,560px)}
+header{text-align:center;margin-bottom:12px}
+h1{margin:0;color:var(--cyan);font-size:clamp(28px,6vw,40px);letter-spacing:4px;text-shadow:0 0 12px #26dfff,0 0 30px #6b4dff}
+.sub{font-size:12px;color:#aeb8e8;margin-top:3px;letter-spacing:2px}
+.hud{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:9px}
+.stat{background:#121936;border:1px solid #344475;border-radius:10px;padding:7px 4px;text-align:center}
+.stat small{display:block;color:#a9b9e7;font-size:10px}.stat strong{font-size:17px}
+.arena{position:relative;border:2px solid #526ab2;border-radius:13px;overflow:hidden;background:#050719;box-shadow:0 0 25px #4c5dff55}
+canvas{display:block;width:100%;height:auto;touch-action:none}
+.overlay{position:absolute;inset:0;background:#050719dc;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.overlay.hide{display:none}
+.dialog{max-width:350px}.dialog h2{color:var(--gold);font-size:28px;margin:0 0 8px;text-shadow:0 0 14px #ffad4c}
+.dialog p{font-size:13px;line-height:1.7;color:#d0d8f5;margin:8px 0 18px}
+button{border:1px solid #617ed0;border-radius:10px;background:linear-gradient(#3459a5,#1a3474);color:white;font-weight:700;padding:11px 18px;cursor:pointer}
+button:active{transform:translateY(2px)}
+.primary{background:linear-gradient(#26c3d1,#14718f);border-color:#8afaff;color:#041522;padding:12px 28px;font-size:15px}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.move{display:flex;gap:8px}
+.ctrl{width:58px;height:52px;padding:0;font-size:21px;touch-action:none;user-select:none}
+.fire{height:52px;min-width:105px;background:linear-gradient(#b33b91,#67256f);border-color:#ff9de2;touch-action:none;user-select:none}
+.help{text-align:center;color:#9daedb;font-size:11px;line-height:1.6;margin:10px 0 0}
+@media(max-width:390px){body{padding:9px}.stat strong{font-size:15px}.ctrl{width:52px}.fire{min-width:88px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>DANMAKU</h1><div class="sub">BULLET HELL · 탄막을 피하고 살아남아라</div></header>
+<div class="hud">
+ <div class="stat"><small>SCORE</small><strong id="score">000000</strong></div>
+ <div class="stat"><small>BEST</small><strong id="best">000000</strong></div>
+ <div class="stat"><small>STAGE</small><strong id="stage">1</strong></div>
+ <div class="stat"><small>LIFE</small><strong id="life">3</strong></div>
+</div>
+<div class="arena">
+<canvas id="c" width="480" height="640"></canvas>
+<div class="overlay" id="overlay"><div class="dialog">
+<h2 id="title">BULLET HELL</h2>
+<p id="message">쏟아지는 탄막을 피하면서 적을 격추하세요!<br>작은 코어가 실제 피격 판정입니다.<br><br>이동: 방향키 / WASD · 발사: Space<br>집중 이동: Shift · 일시정지: P</p>
+<button class="primary" id="start">게임 시작</button>
+</div></div>
+</div>
+<div class="controls">
+ <div class="move"><button class="ctrl" id="left">◀</button><button class="ctrl" id="right">▶</button></div>
+ <button class="fire" id="shoot">FIRE ✦</button>
+</div>
+<p class="help">PC: 방향키 또는 WASD 이동 · Space 연속 발사 · Shift 저속 정밀 이동 · P 일시정지<br>모바일: 좌우 버튼과 FIRE 버튼을 누른 채 조작</p>
+</div>
+<script>
+(()=>{
+const canvas=document.getElementById('c'),ctx=canvas.getContext('2d'),W=480,H=640,$=id=>document.getElementById(id);
+let mode='ready',score=0,best=+(localStorage.getItem('danmakuBest')||0),stage=1,lives=3;
+let player,shots=[],enemyShots=[],enemies=[],particles=[],keys={},last=0,fireCd=0,spawnCd=0,stageTime=0,boss=null,invuln=0;
+$('best').textContent=String(best).padStart(6,'0');
+const stars=Array.from({length:100},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.25,v:18+Math.random()*42,a:.2+Math.random()*.65}));
+function hud(){$('score').textContent=String(score).padStart(6,'0');$('best').textContent=String(best).padStart(6,'0');$('stage').textContent=stage;$('life').textContent=lives}
+function overlay(t,m,b){$('title').textContent=t;$('message').innerHTML=m;$('start').textContent=b||'다시 시작';$('overlay').classList.remove('hide')}
+function reset(){score=0;stage=1;lives=3;shots=[];enemyShots=[];particles=[];enemies=[];boss=null;keys={};fireCd=0;spawnCd=.5;stageTime=0;invuln=1.8;player={x:W/2,y:H-70,r:7,speed:250};hud();spawnWave()}
+function spawnWave(){enemies=[];let count=5+Math.min(stage,5);for(let i=0;i<count;i++){enemies.push({x:65+i*(350/(count-1)),y:75+(i%2)*28,baseX:65+i*(350/(count-1)),hp:3+stage,phase:i*.9,r:17,fire:1+Math.random()*.8})}}
+function begin(){reset();mode='play';$('overlay').classList.add('hide');last=performance.now();requestAnimationFrame(loop)}
+function pause(){if(mode==='play'){mode='pause';overlay('PAUSED','잠시 쉬어가세요. 준비되면 계속할 수 있습니다.','계속하기')}else if(mode==='pause'){mode='play';$('overlay').classList.add('hide');last=performance.now();requestAnimationFrame(loop)}}
+function add(n){score+=n;if(score>best){best=score;localStorage.setItem('danmakuBest',best)}hud()}
+function burst(x,y,color,n=12){for(let i=0;i<n;i++){let a=Math.random()*Math.PI*2,v=35+Math.random()*150;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:.35+Math.random()*.55,max:.9,color,r:1+Math.random()*3})}}
+function bullet(x,y,a,speed,r=5,color='#ff6b9f'){enemyShots.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,r,color})}
+function radial(e,n,speed,offset=0){for(let i=0;i<n;i++)bullet(e.x,e.y,offset+i*Math.PI*2/n,speed,5,['#ff669d','#ffca72','#b48cff'][i%3])}
+function fan(e,n,speed,center,spread){for(let i=0;i<n;i++)bullet(e.x,e.y,center-spread/2+spread*i/(n-1),speed,5,'#70eaff')}
+function lose(){if(invuln>0)return;lives--;hud();invuln=2.2;burst(player.x,player.y,'#76f5ff',24);if(lives<=0){mode='over';overlay('GAME OVER',`최종 점수: <b>${score.toLocaleString()}</b><br>탄막을 뚫고 다시 도전해 보세요!`,'다시 도전')}}
+function update(dt,t){
+ for(let s of stars){s.y+=s.v*dt;if(s.y>H){s.y=0;s.x=Math.random()*W}}
+ if(mode!=='play')return;
+ let slow=keys.Shift||keys.shift,spd=slow?player.speed*.43:player.speed;
+ if(keys.ArrowLeft||keys.a||keys.A)player.x-=spd*dt;if(keys.ArrowRight||keys.d||keys.D)player.x+=spd*dt;
+ if(keys.ArrowUp||keys.w||keys.W)player.y-=spd*dt;if(keys.ArrowDown||keys.s||keys.S)player.y+=spd*dt;
+ player.x=Math.max(18,Math.min(W-18,player.x));player.y=Math.max(35,Math.min(H-24,player.y));
+ invuln=Math.max(0,invuln-dt);fireCd-=dt;
+ if((keys.Space||keys[' '])&&fireCd<=0){shots.push({x:player.x-8,y:player.y-14,vy:-520},{x:player.x+8,y:player.y-14,vy:-520});fireCd=.12}
+ shots.forEach(b=>b.y+=b.vy*dt);shots=shots.filter(b=>b.y>-15);
+ stageTime+=dt;spawnCd-=dt;
+ if(!boss&&stageTime>24){boss={x:W/2,y:100,hp:90+stage*25,max:90+stage*25,dir:1,fire:.5};enemies=[];enemyShots=[]}
+ if(boss){
+  boss.x+=boss.dir*(75+stage*4)*dt;if(boss.x>W-65||boss.x<65)boss.dir*=-1;boss.y=95+Math.sin(t/550)*22;boss.fire-=dt;
+  if(boss.fire<=0){let a=Math.atan2(player.y-boss.y,player.x-boss.x);fan(boss,7,145,a,1.15);radial(boss,12,105,t/700);boss.fire=Math.max(.48,.9-stage*.035)}
+ }else{
+  enemies.forEach((e,i)=>{e.x=e.baseX+Math.sin(t/700+e.phase)*30;e.y=76+Math.sin(t/850+e.phase)*16;e.fire-=dt;if(e.fire<=0){let a=Math.atan2(player.y-e.y,player.x-e.x);fan(e,3+Math.min(2,Math.floor(stage/3)),115+stage*5,a,.62);e.fire=Math.max(.65,1.65-stage*.07)}});
+ }
+ enemyShots.forEach(b=>{b.x+=b.vx*dt;b.y+=b.vy*dt});enemyShots=enemyShots.filter(b=>b.y<H+25&&b.y>-25&&b.x>-25&&b.x<W+25);
+ for(let i=shots.length-1;i>=0;i--){let b=shots[i],hit=false;
+  if(boss&&Math.hypot(b.x-boss.x,b.y-boss.y)<43){boss.hp--;hit=true;if(boss.hp<=0){burst(boss.x,boss.y,'#ffe17b',60);add(2500*stage);boss=null;stage++;stageTime=0;spawnWave();enemyShots=[];}}
+  else for(let j=enemies.length-1;j>=0;j--){let e=enemies[j];if(Math.hypot(b.x-e.x,b.y-e.y)<e.r+5){e.hp--;hit=true;if(e.hp<=0){burst(e.x,e.y,'#ff82c8',15);enemies.splice(j,1);add(100*stage)}break}}
+  if(hit)shots.splice(i,1)
+ }
+ if(invuln<=0){for(let b of enemyShots){if(Math.hypot(b.x-player.x,b.y-player.y)<b.r+5){lose();break}}}
+ if(!boss&&enemies.length===0){stage++;stageTime=0;spawnWave();enemyShots=[];invuln=Math.max(invuln,.7);hud()}
+ particles.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.985;p.vy*=.985;p.life-=dt});particles=particles.filter(p=>p.life>0);
+}
+function draw(){
+ ctx.clearRect(0,0,W,H);let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#10143a');g.addColorStop(1,'#030512');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ stars.forEach(s=>{ctx.globalAlpha=s.a;ctx.fillStyle='#d5eaff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill()});ctx.globalAlpha=1;
+ // player shots
+ shots.forEach(b=>{ctx.shadowColor='#7cfaff';ctx.shadowBlur=12;ctx.fillStyle='#b8ffff';ctx.fillRect(b.x-2,b.y-10,4,15)});ctx.shadowBlur=0;
+ // enemies
+ enemies.forEach(e=>{ctx.save();ctx.translate(e.x,e.y);ctx.shadowColor='#ff5eb7';ctx.shadowBlur=16;ctx.fillStyle='#e65ba9';ctx.beginPath();ctx.moveTo(0,-17);ctx.lineTo(18,-4);ctx.lineTo(12,12);ctx.lineTo(0,7);ctx.lineTo(-12,12);ctx.lineTo(-18,-4);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.fillRect(-8,-3,5,4);ctx.fillRect(3,-3,5,4);ctx.restore()});
+ if(boss){ctx.save();ctx.translate(boss.x,boss.y);ctx.shadowColor='#ff4e91';ctx.shadowBlur=25;ctx.fillStyle='#a84bcb';ctx.beginPath();ctx.moveTo(0,-42);ctx.lineTo(42,-18);ctx.lineTo(54,16);ctx.lineTo(20,33);ctx.lineTo(0,25);ctx.lineTo(-20,33);ctx.lineTo(-54,16);ctx.lineTo(-42,-18);ctx.closePath();ctx.fill();ctx.fillStyle='#fff1b3';ctx.beginPath();ctx.arc(0,-4,10,0,7);ctx.fill();ctx.restore();ctx.fillStyle='#39172e';ctx.fillRect(90,30,300,8);ctx.fillStyle='#ff65a6';ctx.fillRect(90,30,300*Math.max(0,boss.hp/boss.max),8)}
+ // enemy bullets
+ enemyShots.forEach(b=>{ctx.shadowColor=b.color;ctx.shadowBlur=10;ctx.fillStyle=b.color;ctx.beginPath();ctx.arc(b.x,b.y,b.r,0,7);ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.stroke()});ctx.shadowBlur=0;
+ // player ship and hitbox
+ if(mode!=='over'&&!(invuln>0&&Math.floor(performance.now()/80)%2===0)){ctx.save();ctx.translate(player.x,player.y);ctx.shadowColor='#6df7ff';ctx.shadowBlur=18;ctx.fillStyle='#55dff5';ctx.beginPath();ctx.moveTo(0,-17);ctx.lineTo(14,13);ctx.lineTo(0,7);ctx.lineTo(-14,13);ctx.closePath();ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(0,-3,4,0,7);ctx.fill();if(keys.Shift||keys.shift){ctx.strokeStyle='#fff5a8';ctx.beginPath();ctx.arc(0,0,5,0,7);ctx.stroke()}ctx.restore()}
+ particles.forEach(p=>{ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill()});ctx.globalAlpha=1;
+ ctx.textAlign='center';ctx.font='11px system-ui';ctx.fillStyle='#8fa3d9';ctx.fillText('FOCUS: SHIFT',W/2,H-10);
+}
+function loop(t){if(mode!=='play')return;let dt=Math.min((t-last)/1000,.03);last=t;update(dt,t);draw();if(mode==='play')requestAnimationFrame(loop)}
+function key(k,v){keys[k]=v}
+window.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' ','Space'].includes(e.key))e.preventDefault();if(e.key==='p'||e.key==='P'){pause();return}if(e.key==='Enter'&&(mode==='ready'||mode==='over')){begin();return}key(e.key,true)});
+window.addEventListener('keyup',e=>key(e.key,false));window.addEventListener('blur',()=>{keys={};if(mode==='play')pause()});
+function hold(id,k){let el=$(id);el.addEventListener('pointerdown',e=>{e.preventDefault();el.setPointerCapture(e.pointerId);key(k,true)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>el.addEventListener(ev,()=>key(k,false)))}
+hold('left','ArrowLeft');hold('right','ArrowRight');hold('shoot','Space');
+$('start').addEventListener('click',()=>{if(mode==='pause')pause();else begin()});
+reset();mode='ready';draw();
+})();
+</script>
+</body>
+</html>

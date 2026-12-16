@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>지뢰찾기</title>
+<style>
+:root{--bg:#eef2f7;--panel:#fff;--text:#243247;--muted:#68778c;--line:#d7dfeb;--accent:#3569c8;--tile:#cbd5e1;--tile-dark:#aebdce}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;background:var(--bg);color:var(--text);font-family:Arial,"Malgun Gothic",sans-serif;display:flex;justify-content:center;align-items:center}
+.game{width:min(100%,620px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+h1{margin:0;font-size:clamp(30px,7vw,42px);letter-spacing:-1px}
+.subtitle{font-size:13px;color:var(--muted);margin-top:5px}
+button,select{font:inherit}
+button{border:0;border-radius:8px;padding:10px 14px;background:var(--accent);color:white;font-weight:800;cursor:pointer;touch-action:manipulation}
+button.secondary{background:#e5ebf3;color:var(--text);border:1px solid var(--line)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.stats{display:flex;gap:8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:92px}
+.stat small{display:block;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.8px}
+.stat strong{font-size:20px;font-variant-numeric:tabular-nums}
+.controls{display:flex;gap:7px;align-items:center}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-weight:700}
+.board-wrap{background:#b8c4d3;padding:9px;border-radius:10px;overflow:auto;max-width:100%}
+.board{display:grid;gap:3px;width:max-content;margin:auto;touch-action:manipulation}
+.cell{width:clamp(25px,5.8vw,34px);height:clamp(25px,5.8vw,34px);display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#f7f9fc,#c7d2df);border:1px solid #aab8c8;border-radius:4px;font-size:clamp(12px,3vw,17px);font-weight:900;cursor:pointer;user-select:none;position:relative}
+.cell:not(.revealed):active{filter:brightness(.92)}
+.cell.revealed{background:#e8edf3;border:1px solid #d0d9e4;cursor:default}
+.cell.flagged{color:#d94c4c}
+.cell.mine{background:#f3b5b5;border-color:#dc7777}
+.cell.exploded{background:#e34e4e;color:#fff}
+.cell.wrong{background:#f4c7c7;color:#a32323}
+.n1{color:#2764d4}.n2{color:#27844c}.n3{color:#d04444}.n4{color:#563caa}.n5{color:#9c3d24}.n6{color:#168c96}.n7{color:#30343b}.n8{color:#68778c}
+.message{margin-top:12px;padding:11px 13px;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--muted);font-size:13px;line-height:1.5;min-height:42px}
+.help{font-size:12px;color:var(--muted);line-height:1.7;margin-top:10px}
+.overlay{position:fixed;inset:0;background:#17233788;display:none;align-items:center;justify-content:center;padding:20px;z-index:5}
+.overlay.show{display:flex}
+.dialog{width:min(100%,340px);background:white;border-radius:14px;padding:24px;text-align:center;box-shadow:0 16px 50px #0003}
+.dialog strong{font-size:27px;display:block;margin-bottom:8px}
+.dialog p{font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 18px}
+.dialog button{min-width:120px}
+@media(max-width:420px){body{padding:14px 9px;align-items:flex-start}.stat{min-width:78px;padding:7px 9px}.stat strong{font-size:18px}.toolbar{gap:7px}.controls{width:100%;justify-content:space-between}.board-wrap{padding:6px}.board{gap:2px}.cell{width:clamp(23px,7.4vw,31px);height:clamp(23px,7.4vw,31px);border-radius:3px}}
+</style>
+</head>
+<body>
+<main class="game">
+<header>
+ <div><h1>💣 지뢰찾기</h1><div class="subtitle">숫자를 단서로 지뢰가 없는 칸을 모두 찾아보세요!</div></div>
+ <button id="reset">새 게임</button>
+</header>
+<div class="toolbar">
+ <div class="stats">
+  <div class="stat"><small>MINES</small><strong id="mineCount">10</strong></div>
+  <div class="stat"><small>TIME</small><strong id="timer">000</strong></div>
+ </div>
+ <div class="controls">
+  <select id="difficulty" aria-label="난이도">
+   <option value="easy">초급 · 9×9</option>
+   <option value="medium">중급 · 16×16</option>
+   <option value="hard">고급 · 16×30</option>
+  </select>
+  <button class="secondary" id="flagMode">🚩 깃발 모드 OFF</button>
+ </div>
+</div>
+<div class="board-wrap"><div class="board" id="board" role="grid" aria-label="지뢰찾기 보드"></div></div>
+<div class="message" id="message" aria-live="polite">첫 번째 칸을 열어보세요. 첫 클릭에서는 지뢰가 나오지 않습니다.</div>
+<div class="help">
+ PC: 마우스 왼쪽 클릭으로 칸 열기 · 오른쪽 클릭으로 깃발 표시<br>
+ 모바일: 깃발 모드를 켠 뒤 칸을 터치하면 깃발을 표시할 수 있어요.
+</div>
+</main>
+<div class="overlay" id="overlay">
+ <div class="dialog">
+  <strong id="resultTitle">게임 종료</strong>
+  <p id="resultText"></p>
+  <button id="playAgain">다시 도전하기</button>
+ </div>
+</div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const presets={easy:{rows:9,cols:9,mines:10},medium:{rows:16,cols:16,mines:40},hard:{rows:16,cols:30,mines:99}};
+let rows,cols,mineTotal,cells,started,ended,won,flags,opened,seconds,timerId,flagMode=false,exploded=-1;
+function newGame(){
+ clearInterval(timerId);timerId=null;
+ const p=presets[$('difficulty').value];rows=p.rows;cols=p.cols;mineTotal=p.mines;
+ cells=Array.from({length:rows*cols},()=>({mine:false,near:0,open:false,flag:false}));
+ started=false;ended=false;won=false;flags=0;opened=0;seconds=0;exploded=-1;flagMode=false;
+ $('flagMode').textContent='🚩 깃발 모드 OFF';$('flagMode').classList.add('secondary');
+ $('mineCount').textContent=mineTotal;$('timer').textContent='000';
+ $('message').textContent='첫 번째 칸을 열어보세요. 첫 클릭에서는 지뢰가 나오지 않습니다.';
+ $('overlay').classList.remove('show');
+ render();
+}
+function neighbors(index){
+ const r=Math.floor(index/cols),c=index%cols,out=[];
+ for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++){
+  if(!dr&&!dc)continue;const nr=r+dr,nc=c+dc;
+  if(nr>=0&&nr<rows&&nc>=0&&nc<cols)out.push(nr*cols+nc);
+ }return out;
+}
+function placeMines(first){
+ const candidates=[];
+ for(let i=0;i<cells.length;i++)if(i!==first&&!neighbors(first).includes(i))candidates.push(i);
+ // 첫 칸 주변까지 안전하게 보장하고, 남은 후보가 충분하지 않은 경우 전체에서 첫 칸만 제외한다.
+ let pool=candidates;
+ if(pool.length<mineTotal){pool=[];for(let i=0;i<cells.length;i++)if(i!==first)pool.push(i);}
+ for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
+ pool.slice(0,mineTotal).forEach(i=>cells[i].mine=true);
+ cells.forEach((cell,i)=>{cell.near=cell.mine?0:neighbors(i).filter(n=>cells[n].mine).length;});
+}
+function startTimer(){
+ if(timerId)return;
+ timerId=setInterval(()=>{if(!ended){seconds++;$('timer').textContent=String(Math.min(seconds,999)).padStart(3,'0');}},1000);
+}
+function reveal(index){
+ if(ended)return;const cell=cells[index];if(cell.open||cell.flag)return;
+ if(!started){placeMines(index);started=true;startTimer();}
+ if(cell.mine){cell.open=true;exploded=index;finish(false);render();return;}
+ flood(index);checkWin();render();
+}
+function flood(index){
+ const queue=[index];
+ while(queue.length){
+  const i=queue.shift(),cell=cells[i];
+  if(cell.open||cell.flag||cell.mine)continue;
+  cell.open=true;opened++;
+  if(cell.near===0)neighbors(i).forEach(n=>{if(!cells[n].open&&!cells[n].flag&&!cells[n].mine)queue.push(n);});
+ }
+}
+function toggleFlag(index){
+ if(ended)return;const cell=cells[index];if(cell.open)return;
+ if(cell.flag){cell.flag=false;flags--;}
+ else{if(flags>=mineTotal)return;cell.flag=true;flags++;}
+ $('mineCount').textContent=mineTotal-flags;
+ render();
+}
+function checkWin(){if(opened===cells.length-mineTotal)finish(true);}
+function finish(success){
+ ended=true;won=success;clearInterval(timerId);timerId=null;
+ if(success){
+  cells.forEach(cell=>{if(cell.mine)cell.flag=true;});
+  flags=mineTotal;$('mineCount').textContent=0;
+  $('message').textContent='축하합니다! 모든 안전한 칸을 열었습니다.';
+  $('resultTitle').textContent='🎉 승리!';
+  $('resultText').textContent=`${seconds}초 만에 모든 지뢰를 찾았습니다.`;
+ }else{
+  cells.forEach(cell=>{if(cell.mine)cell.open=true;else if(cell.flag&&!cell.mine)cell.wrong=true;});
+  $('message').textContent='지뢰를 밟았습니다. 다시 도전해 보세요!';
+  $('resultTitle').textContent='💥 게임 오버';
+  $('resultText').textContent=`기록: ${seconds}초 · 안전하게 연 칸: ${opened}개`;
+ }
+ setTimeout(()=>$('overlay').classList.add('show'),success?250:450);
+}
+function render(){
+ const board=$('board');board.innerHTML='';
+ board.style.gridTemplateColumns=`repeat(${cols}, ${cols>=25?'clamp(18px,2.8vw,25px)':'var(--cell-size)'})`;
+ board.style.setProperty('--cell-size',cols===9?'clamp(25px,5.8vw,34px)':cols===16?'clamp(20px,4vw,30px)':'clamp(17px,2.8vw,25px)');
+ cells.forEach((cell,i)=>{
+  const btn=document.createElement('button');btn.type='button';btn.className='cell';btn.setAttribute('role','gridcell');
+  btn.setAttribute('aria-label',`행 ${Math.floor(i/cols)+1}, 열 ${i%cols+1}`);
+  if(cell.open){
+   btn.classList.add('revealed');
+   if(cell.mine){btn.classList.add('mine');btn.textContent='💣';if(i===exploded)btn.classList.add('exploded');}
+   else if(cell.near){btn.textContent=cell.near;btn.classList.add('n'+cell.near);}
+  }else if(cell.flag){btn.classList.add('flagged');btn.textContent='🚩';}
+  if(cell.wrong){btn.classList.add('wrong');btn.textContent='✕';}
+  btn.addEventListener('click',()=>{
+   if(flagMode)toggleFlag(i);else reveal(i);
+  });
+  btn.addEventListener('contextmenu',e=>{e.preventDefault();toggleFlag(i);});
+  board.appendChild(btn);
+ });
+}
+$('reset').addEventListener('click',newGame);
+$('playAgain').addEventListener('click',newGame);
+$('difficulty').addEventListener('change',newGame);
+$('flagMode').addEventListener('click',()=>{
+ if(ended)return;flagMode=!flagMode;
+ $('flagMode').textContent=flagMode?'🚩 깃발 모드 ON':'🚩 깃발 모드 OFF';
+ $('flagMode').classList.toggle('secondary',!flagMode);
+ $('message').textContent=flagMode?'깃발 모드입니다. 칸을 눌러 깃발을 표시하거나 제거하세요.':'열기 모드입니다. 칸을 눌러 안전한지 확인하세요.';
+});
+newGame();
+})();
+</script>
+</body>
+</html>

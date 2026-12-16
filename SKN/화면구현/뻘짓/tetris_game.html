@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>테트리스</title>
+<style>
+:root{--bg:#101827;--panel:#1b2940;--text:#edf3ff;--muted:#aab8d0;--accent:#65d6c4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(circle at top,#243653,#101827 65%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;justify-content:center;align-items:center}
+.game{width:min(100%,620px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+h1{margin:0;font-size:clamp(34px,8vw,52px);letter-spacing:2px;font-weight:900}
+header p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:14px;align-items:start}
+.board-wrap{position:relative;width:100%;max-width:360px;justify-self:center;background:#0a1220;border:3px solid #34445e;border-radius:10px;padding:5px;box-shadow:0 14px 35px #0005}
+#board{display:block;width:100%;height:auto;aspect-ratio:1/2; background:#0c1728;border-radius:4px}
+.side{display:flex;flex-direction:column;gap:10px}
+.panel{background:var(--panel);border:1px solid #34445e;border-radius:9px;padding:11px}
+.panel h2{font-size:11px;letter-spacing:1.5px;color:var(--muted);margin:0 0 8px}
+.stat{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin:7px 0}
+.stat span{font-size:12px;color:var(--muted)}.stat strong{font-size:19px;font-variant-numeric:tabular-nums}
+#next{display:block;width:100%;height:auto;aspect-ratio:1.25;background:#101c30;border-radius:6px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+button{border:0;border-radius:7px;padding:10px 8px;background:var(--accent);color:#10212b;font-weight:800;font-size:13px;cursor:pointer;touch-action:manipulation}
+button.secondary{background:#34445e;color:var(--text)}
+button:active{transform:translateY(1px)}
+.help{color:var(--muted);font-size:12px;line-height:1.7;margin-top:14px}
+kbd{display:inline-block;background:#263650;border:1px solid #435574;border-radius:4px;padding:1px 5px;color:white;font-size:11px}
+.status{min-height:20px;color:var(--accent);font-size:12px;margin-top:8px}
+.overlay{position:absolute;inset:5px;background:#091322d9;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;text-align:center;border-radius:5px}
+.overlay.show{display:flex}.overlay strong{font-size:30px}.overlay span{font-size:13px;color:#c5d1e3}
+.touch{display:none;grid-template-columns:repeat(4,1fr);gap:8px;margin:13px auto 0;max-width:360px}
+.touch button{font-size:19px;padding:12px 4px;background:#263b57;color:white;border:1px solid #405979}
+.touch button.drop{background:var(--accent);color:#10212b}
+@media(max-width:520px){
+ body{padding:14px 10px;align-items:flex-start}
+ .layout{grid-template-columns:minmax(0,1fr) 112px;gap:9px}
+ .board-wrap{padding:4px;border-width:2px}
+ .panel{padding:8px}.stat strong{font-size:16px}
+ .touch{display:grid}
+ .help{font-size:11px}
+}
+@media(max-width:360px){.layout{grid-template-columns:minmax(0,1fr) 96px}.panel{padding:6px}}
+</style>
+</head>
+<body>
+<main class="game">
+  <header>
+    <div><h1>테트리스</h1><p>블록을 쌓고 한 줄씩 지워 보세요!</p></div>
+    <button id="restart">새 게임 ↻</button>
+  </header>
+  <section class="layout">
+    <div class="board-wrap">
+      <canvas id="board" width="300" height="600" aria-label="테트리스 게임 보드"></canvas>
+      <div class="overlay" id="overlay">
+        <strong id="overlayTitle">일시정지</strong>
+        <span id="overlayText">계속하려면 버튼을 누르세요.</span>
+        <button id="overlayBtn">계속하기</button>
+      </div>
+    </div>
+    <aside class="side">
+      <div class="panel"><h2>NEXT</h2><canvas id="next" width="120" height="96"></canvas></div>
+      <div class="panel">
+        <h2>STATUS</h2>
+        <div class="stat"><span>점수</span><strong id="score">0</strong></div>
+        <div class="stat"><span>최고 점수</span><strong id="best">0</strong></div>
+        <div class="stat"><span>지운 줄</span><strong id="lines">0</strong></div>
+        <div class="stat"><span>레벨</span><strong id="level">1</strong></div>
+      </div>
+      <div class="actions">
+        <button class="secondary" id="pause">일시정지</button>
+        <button class="secondary" id="soundless" title="키보드 조작 안내">조작 안내</button>
+      </div>
+    </aside>
+  </section>
+  <div class="touch" aria-label="터치 조작">
+    <button data-action="left" aria-label="왼쪽">◀</button>
+    <button data-action="rotate" aria-label="회전">⟳</button>
+    <button data-action="right" aria-label="오른쪽">▶</button>
+    <button class="drop" data-action="drop" aria-label="빠르게 내리기">▼</button>
+    <button data-action="down" style="grid-column:2/4" aria-label="아래로">아래로</button>
+  </div>
+  <div class="help">
+    키보드: <kbd>←</kbd> <kbd>→</kbd> 이동 · <kbd>↓</kbd> 빠르게 내리기 ·
+    <kbd>↑</kbd> 회전 · <kbd>Space</kbd> 즉시 내리기 · <kbd>P</kbd> 일시정지
+  </div>
+  <div class="status" id="status" aria-live="polite">게임을 시작해 보세요!</div>
+</main>
+<script>
+(() => {
+  const COLS=10, ROWS=20, SIZE=30;
+  const COLORS={I:'#38c9d8',O:'#f4d35e',T:'#ad83ed',S:'#65c98b',Z:'#ed6b78',J:'#6395ed',L:'#f2a65a'};
+  const SHAPES={
+    I:[[1,1,1,1]],
+    O:[[1,1],[1,1]],
+    T:[[0,1,0],[1,1,1]],
+    S:[[0,1,1],[1,1,0]],
+    Z:[[1,1,0],[0,1,1]],
+    J:[[1,0,0],[1,1,1]],
+    L:[[0,0,1],[1,1,1]]
+  };
+  const $=id=>document.getElementById(id);
+  const canvas=$('board'),ctx=canvas.getContext('2d'),nextCanvas=$('next'),nctx=nextCanvas.getContext('2d');
+  let grid,active,nextType,score,lines,level,best=0,paused=false,ended=false,dropCounter=0,lastTime=0,raf=0;
+  try{best=Number(localStorage.getItem('tetris-best'))||0}catch(e){}
+  const clone=m=>m.map(row=>row.slice());
+  function randomType(){return Object.keys(SHAPES)[Math.floor(Math.random()*7)];}
+  function newPiece(type){
+    const matrix=clone(SHAPES[type]);
+    return {type,matrix,x:Math.floor((COLS-matrix[0].length)/2),y:0};
+  }
+  function reset(){
+    cancelAnimationFrame(raf);
+    grid=Array.from({length:ROWS},()=>Array(COLS).fill(null));
+    score=0;lines=0;level=1;paused=false;ended=false;dropCounter=0;lastTime=0;
+    nextType=randomType();active=newPiece(randomType());spawnNext();
+    updateStats();hideOverlay();$('status').textContent='게임 시작! 블록을 쌓아 보세요.';
+    draw();raf=requestAnimationFrame(loop);
+  }
+  function spawnNext(){const t=nextType;nextType=randomType();active=newPiece(t);drawNext();if(collides(active)){endGame();}}
+  function collides(piece){
+    for(let y=0;y<piece.matrix.length;y++)for(let x=0;x<piece.matrix[y].length;x++){
+      if(!piece.matrix[y][x])continue;
+      const nx=piece.x+x,ny=piece.y+y;
+      if(nx<0||nx>=COLS||ny>=ROWS)return true;
+      if(ny>=0&&grid[ny][nx])return true;
+    }return false;
+  }
+  function merge(){
+    active.matrix.forEach((row,y)=>row.forEach((v,x)=>{
+      if(v){const gy=active.y+y,gx=active.x+x;if(gy>=0)grid[gy][gx]=active.type;}
+    }));
+    clearLines();spawnNext();
+  }
+  function clearLines(){
+    let cleared=0;
+    outer:for(let y=ROWS-1;y>=0;y--){
+      if(grid[y].every(Boolean)){grid.splice(y,1);grid.unshift(Array(COLS).fill(null));cleared++;y++;}
+    }
+    if(cleared){
+      const points=[0,100,300,500,800];
+      score+=points[cleared]*level;lines+=cleared;level=Math.floor(lines/10)+1;
+      $('status').textContent=cleared===4?'테트리스! 4줄을 한 번에 지웠어요!':cleared+'줄을 지웠습니다!';
+      if(score>best){best=score;try{localStorage.setItem('tetris-best',best)}catch(e){}}
+      updateStats();
+    }
+  }
+  function rotate(matrix){
+    return matrix[0].map((_,i)=>matrix.map(row=>row[i]).reverse());
+  }
+  function rotateActive(){
+    const old=active.matrix;active.matrix=rotate(old);
+    if(collides(active)){
+      active.x++;if(collides(active)){active.x-=2;if(collides(active)){active.x++;active.matrix=old;}}
+    }
+    draw();
+  }
+  function move(dx){
+    active.x+=dx;if(collides(active))active.x-=dx;draw();
+  }
+  function softDrop(){
+    active.y++;
+    if(collides(active)){active.y--;merge();}
+    else{score++;updateStats();}
+    dropCounter=0;draw();
+  }
+  function hardDrop(){
+    let distance=0;
+    while(!collides({...active,y:active.y+1})){active.y++;distance++;}
+    score+=distance*2;merge();updateStats();draw();
+  }
+  function updateStats(){
+    $('score').textContent=score.toLocaleString();$('best').textContent=best.toLocaleString();
+    $('lines').textContent=lines;$('level').textContent=level;
+  }
+  function drawCell(context,x,y,color,size=SIZE){
+    context.fillStyle=color;context.fillRect(x*size+1,y*size+1,size-2,size-2);
+    context.fillStyle='rgba(255,255,255,.16)';context.fillRect(x*size+2,y*size+2,size-4,3);
+    context.strokeStyle='rgba(0,0,0,.18)';context.strokeRect(x*size+1.5,y*size+1.5,size-3,size-3);
+  }
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle='#0c1728';ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.strokeStyle='rgba(140,165,200,.10)';ctx.lineWidth=1;
+    for(let x=0;x<=COLS;x++){ctx.beginPath();ctx.moveTo(x*SIZE,0);ctx.lineTo(x*SIZE,600);ctx.stroke();}
+    for(let y=0;y<=ROWS;y++){ctx.beginPath();ctx.moveTo(0,y*SIZE);ctx.lineTo(300,y*SIZE);ctx.stroke();}
+    grid.forEach((row,y)=>row.forEach((type,x)=>{if(type)drawCell(ctx,x,y,COLORS[type]);}));
+    if(active){
+      let ghostY=active.y;
+      while(!collides({...active,y:ghostY+1}))ghostY++;
+      active.matrix.forEach((row,y)=>row.forEach((v,x)=>{
+        if(v&&ghostY+y>=0){ctx.fillStyle=COLORS[active.type]+'35';ctx.fillRect((active.x+x)*SIZE+2,(ghostY+y)*SIZE+2,SIZE-4,SIZE-4);}
+      }));
+      active.matrix.forEach((row,y)=>row.forEach((v,x)=>{
+        if(v&&active.y+y>=0)drawCell(ctx,active.x+x,active.y+y,COLORS[active.type]);
+      }));
+    }
+  }
+  function drawNext(){
+    nctx.clearRect(0,0,120,96);nctx.fillStyle='#101c30';nctx.fillRect(0,0,120,96);
+    const m=SHAPES[nextType],s=20,w=m[0].length*s,h=m.length*s,ox=(120-w)/2,oy=(96-h)/2;
+    m.forEach((row,y)=>row.forEach((v,x)=>{if(v){nctx.fillStyle=COLORS[nextType];nctx.fillRect(ox+x*s+1,oy+y*s+1,s-2,s-2);nctx.fillStyle='rgba(255,255,255,.18)';nctx.fillRect(ox+x*s+2,oy+y*s+2,s-4,3);}}));
+  }
+  function showOverlay(title,message,buttonText){
+    $('overlayTitle').textContent=title;$('overlayText').textContent=message;$('overlayBtn').textContent=buttonText;$('overlay').classList.add('show');
+  }
+  function hideOverlay(){$('overlay').classList.remove('show');}
+  function endGame(){
+    ended=true;showOverlay('게임 오버','최종 점수: '+score.toLocaleString(),'다시 시작');
+    $('status').textContent='블록이 꼭대기까지 쌓였습니다.';
+  }
+  function togglePause(){
+    if(ended)return;
+    paused=!paused;
+    if(paused){showOverlay('일시정지','잠시 쉬어 가세요.','계속하기');$('pause').textContent='계속하기';}
+    else{hideOverlay();$('pause').textContent='일시정지';lastTime=0;raf=requestAnimationFrame(loop);}
+  }
+  function loop(time=0){
+    if(paused||ended)return;
+    const delta=lastTime?time-lastTime:0;lastTime=time;dropCounter+=delta;
+    const interval=Math.max(90,850-(level-1)*65);
+    if(dropCounter>interval){softDrop();dropCounter=0;}
+    draw();raf=requestAnimationFrame(loop);
+  }
+  function act(action){
+    if(paused||ended)return;
+    if(action==='left')move(-1);
+    if(action==='right')move(1);
+    if(action==='down')softDrop();
+    if(action==='rotate')rotateActive();
+    if(action==='drop')hardDrop();
+  }
+  document.addEventListener('keydown',e=>{
+    const keys=['ArrowLeft','ArrowRight','ArrowDown','ArrowUp',' ','Spacebar'];
+    if(keys.includes(e.key))e.preventDefault();
+    if(e.key==='p'||e.key==='P'){togglePause();return;}
+    if(paused||ended)return;
+    if(e.key==='ArrowLeft')act('left');
+    else if(e.key==='ArrowRight')act('right');
+    else if(e.key==='ArrowDown')act('down');
+    else if(e.key==='ArrowUp')act('rotate');
+    else if(e.key===' '||e.code==='Space')act('drop');
+  });
+  document.querySelectorAll('[data-action]').forEach(btn=>{
+    const action=btn.dataset.action;
+    btn.addEventListener('click',()=>act(action));
+    if(action==='left'||action==='right'||action==='down'){
+      let timer;
+      btn.addEventListener('pointerdown',()=>{timer=setInterval(()=>act(action),115);});
+      ['pointerup','pointerleave','pointercancel'].forEach(ev=>btn.addEventListener(ev,()=>clearInterval(timer)));
+    }
+  });
+  $('restart').addEventListener('click',reset);
+  $('pause').addEventListener('click',togglePause);
+  $('overlayBtn').addEventListener('click',()=>{if(ended)reset();else togglePause();});
+  $('soundless').addEventListener('click',()=>alert('← → 이동 / ↓ 빠르게 내리기 / ↑ 회전 / Space 즉시 내리기 / P 일시정지'));
+  reset();
+})();
+</script>
+</body>
+</html>
