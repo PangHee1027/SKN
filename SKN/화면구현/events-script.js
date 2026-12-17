@@ -26,16 +26,16 @@ form.addEventListener("submit", (event) => {
   deleteBtn.className = "delete-btn";
   deleteBtn.textContent = "삭제";
 
-  // (3) 삭제 버튼 객체에 클릭(click) 이벤트 리스너 직접 부착
+  // (3) DOM 트리에 조립하여 화면에 반영
+  li.append(span, deleteBtn);
+  list.appendChild(li);
+  console.log(`[SUBMIT] 새로운 항목 추가: "${value}"`);
+
+  // (4) 삭제 버튼 객체에 클릭(click) 이벤트 리스너 직접 부착
   deleteBtn.addEventListener("click", () => {
     li.remove(); // 부모 li 객체를 메모리(DOM)에서 제거
     console.log(`[DELETE] 항목 삭제 완료: "${value}"`);
   });
-
-  // (4) DOM 트리에 조립하여 화면에 반영
-  li.append(span, deleteBtn);
-  list.appendChild(li);
-  console.log(`[SUBMIT] 새로운 항목 추가: "${value}"`);
 
   // (5) 입력창 멤버 변수 초기화 및 포커스 유지
   input.value = "";
